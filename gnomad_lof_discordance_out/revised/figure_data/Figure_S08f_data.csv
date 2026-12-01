@@ -1,0 +1,4 @@
+reference_model,observed_raw_contrast,observed_centred_contrast,null_q025,null_median,null_q975,empirical_p,model,p_label
+uniform,37,-12,-15.5,-1,16.5,0.13258674132586742,Uniform residues,P = 0.133
+opportunity,37,-13.25,-14.006249999999994,-0.5,15.5,0.06979302069793021,Stop-SNV opportunities,P = 0.0698
+synonymous,37,-19.75,-15.5,-0.75,16.25,0.0163983601639836,Synonymous variants,P = 0.0164
