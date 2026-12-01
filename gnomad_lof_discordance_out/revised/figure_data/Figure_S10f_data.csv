@@ -1,0 +1,4 @@
+component,contrast,component_label,value_label
+Observed,-0.09553487215264629,Observed mean difference,-9.55 pp
+Expected,-0.05997769403033651,Expected opportunity difference,-6.00 pp
+Opportunity-centred,-0.03555717812230978,Observed minus expected difference,-3.56 pp

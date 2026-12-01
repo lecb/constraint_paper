@@ -1,0 +1,11 @@
+endpoint,definition,statistic,contrast
+proportion_escape_50,"Complete transcript, 50 nt",Median,0.03497410942666417
+proportion_escape_50,"Complete transcript, 50 nt",Mean,-0.09553487215264629
+proportion_escape_55,"Complete transcript, 55 nt",Median,0.03497410942666417
+proportion_escape_55,"Complete transcript, 55 nt",Mean,-0.09232583635900131
+proportion_escape_coding_50,"Final coding junction, 50 nt",Median,0.016114002956108223
+proportion_escape_coding_50,"Final coding junction, 50 nt",Mean,-0.10338304566862803
+proportion_escape_translation_50,"Final translation junction, 50 nt",Median,0.016114002956108223
+proportion_escape_translation_50,"Final translation junction, 50 nt",Mean,-0.10338304566862803
+proportion_escape_stop_start_50,"First PTC nucleotide, 50 nt",Median,0.03497410942666417
+proportion_escape_stop_start_50,"First PTC nucleotide, 50 nt",Mean,-0.09553487215264629
