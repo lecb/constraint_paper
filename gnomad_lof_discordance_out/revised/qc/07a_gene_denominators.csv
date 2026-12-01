@@ -1,0 +1,3 @@
+group,n_genes,n_zero_plof,n_zero_stop_gained,n_genes_with_stop_gained,n_position_evaluable,n_genes_with_unresolved_variants
+Background,328,19,36,292,292,0
+Discordant,32,0,0,32,32,0

@@ -1,0 +1,5 @@
+group,positional_variant_class,n_input,n_validated,n_excluded,proportion_validated
+Background,Frameshift indel,5640,5531,109,0.9806737588652482
+Background,Stop-gained SNV,2523,2523,0,1
+Discordant,Frameshift indel,1334,1302,32,0.9760119940029985
+Discordant,Stop-gained SNV,766,766,0,1

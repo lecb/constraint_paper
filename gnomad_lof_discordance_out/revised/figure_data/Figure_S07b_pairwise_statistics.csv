@@ -1,0 +1,2 @@
+analysis,minimum_variants,n_discordant,n_background,discordant_median,discordant_q1,discordant_q3,background_median,background_q1,background_q3,median_difference,rank_biserial,p_nominal,comparison_status
+Mean pairwise absolute distance,2,32,253,0.3627043602346882,0.32324156779009233,0.387109658165178,0.35211075496146765,0.2708942249763319,0.41961361184662155,0.010593605273220563,0.07065217391304428,0.5157259489679986,Exploratory

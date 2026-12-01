@@ -1,0 +1,5 @@
+figure,format,path,file_size_bytes,width_inches,height_inches,raster_dpi
+S6,PDF,gnomad_lof_discordance_out/revised/figures/Figure_S06_relative_truncation_positions.pdf,146692,12,13,NA
+S6,PNG,gnomad_lof_discordance_out/revised/figures/Figure_S06_relative_truncation_positions.png,1871702,12,13,600
+S7,PDF,gnomad_lof_discordance_out/revised/figures/Figure_S07_positional_sensitivity.pdf,212231,12,13,NA
+S7,PNG,gnomad_lof_discordance_out/revised/figures/Figure_S07_positional_sensitivity.png,2786949,12,13,600

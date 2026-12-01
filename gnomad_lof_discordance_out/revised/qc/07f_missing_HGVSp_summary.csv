@@ -1,0 +1,3 @@
+group,n_missing_HGVSp,n_intronic_HGVSc,n_splice_region,n_affected_genes
+Background,80,67,39,57
+Discordant,30,28,17,16

@@ -1,0 +1,11 @@
+group,positional_variant_class,position_status,n_variants
+Background,Frameshift indel,Missing HGVS protein annotation,80
+Background,Frameshift indel,Native stop retained,8
+Background,Frameshift indel,Native termination codon alteration,12
+Background,Frameshift indel,Uncertain initiation-associated annotation,9
+Background,Frameshift indel,Validated,5531
+Background,Stop-gained SNV,Validated,2523
+Discordant,Frameshift indel,Missing HGVS protein annotation,30
+Discordant,Frameshift indel,Native termination codon alteration,2
+Discordant,Frameshift indel,Validated,1302
+Discordant,Stop-gained SNV,Validated,766

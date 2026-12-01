@@ -1,0 +1,8 @@
+table,n_rows,n_columns,all_values_reconciled
+Table_S13_gene_level_truncation_positions.csv,360,23,TRUE
+Table_S14_positional_comparisons.csv,4,17,TRUE
+Table_S15_positional_ecdf_comparisons.csv,2,13,TRUE
+Table_S16_positional_dispersion_sensitivity.csv,7,14,TRUE
+Table_S17_matched_positional_comparisons.csv,8,24,TRUE
+Table_S18_synonymous_positional_reference.csv,2,14,TRUE
+Table_S19_extended_frameshift_sensitivity.csv,6,16,TRUE

@@ -1,0 +1,9 @@
+group,minimum_variants,n_genes,median_n_variants,q1_n_variants,q3_n_variants,maximum_n_variants
+Background,1,292,6,3,9,137
+Discordant,1,32,19,12.5,29,54
+Background,2,253,6,4,10,137
+Discordant,2,32,19,12.5,29,54
+Background,5,173,8,6,12,137
+Discordant,5,31,19,13,29,54
+Background,10,71,14,11,18.5,137
+Discordant,10,28,20.5,14.75,31,54

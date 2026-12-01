@@ -1,0 +1,2 @@
+test,n_discordant_genes,n_background_genes,observed_statistic,n_permutations,seed,n_as_extreme,null_median,null_q95,null_q99,p_permutation,interpretation
+Gene-weighted maximum ECDF separation,32,292,0.04481778389340685,10000,42,9807,0.08438326355883705,0.1421765080436456,0.17169878074046338,0.9807019298070193,Exploratory unadjusted gene-label permutation

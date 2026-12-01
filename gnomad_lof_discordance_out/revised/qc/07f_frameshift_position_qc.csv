@@ -1,0 +1,3 @@
+group,n_validated,n_VEP_position_available,n_exact_VEP_HGVS_agreement,n_HGVS_later_than_VEP,n_HGVS_earlier_than_VEP,median_HGVS_minus_VEP,maximum_absolute_difference
+Background,5531,5531,2330,3201,0,1,41
+Discordant,1302,1302,562,740,0,1,39

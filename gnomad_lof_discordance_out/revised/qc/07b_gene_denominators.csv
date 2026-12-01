@@ -1,0 +1,3 @@
+group,n_total_genes,n_zero_stop_gained,n_position_evaluable,n_single_variant_genes,n_iqr_evaluable,n_stop_gained_variants,median_variants_per_evaluable_gene
+Background,328,36,292,39,173,2203,6
+Discordant,32,0,32,0,31,709,19

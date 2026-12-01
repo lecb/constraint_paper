@@ -1,0 +1,11 @@
+group,positional_variant_class,hgvs_position_type,n_variants
+Background,Frameshift indel,Direct stop protein annotation,276
+Background,Frameshift indel,Frameshift protein annotation,5267
+Background,Frameshift indel,Missing,80
+Background,Frameshift indel,Native stop retained,8
+Background,Frameshift indel,Uncertain initiation-associated annotation,9
+Background,Stop-gained SNV,Direct stop protein annotation,2523
+Discordant,Frameshift indel,Direct stop protein annotation,56
+Discordant,Frameshift indel,Frameshift protein annotation,1248
+Discordant,Frameshift indel,Missing,30
+Discordant,Stop-gained SNV,Direct stop protein annotation,766

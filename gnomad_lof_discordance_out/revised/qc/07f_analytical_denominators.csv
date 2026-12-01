@@ -1,0 +1,7 @@
+population,group,n_original_genes,n_evaluable_genes,n_zero_variant_genes,n_variants,median_variants_per_evaluable_gene
+Combined extended population,Background,328,323,5,8054,18
+Combined extended population,Discordant,32,32,0,2068,45.5
+Extended frameshift indels,Background,328,318,10,5531,12
+Extended frameshift indels,Discordant,32,32,0,1302,27.5
+Extended stop-gained SNVs,Background,328,298,30,2523,7
+Extended stop-gained SNVs,Discordant,32,32,0,766,20

@@ -1,0 +1,6 @@
+design,eligibility,n_pairs,median_D_cds_length,median_B_cds_length,median_D_n_stop_gained,median_B_n_stop_gained,eligibility_definition
+A,TRUE,31,6414,3159,19,8,position_evaluable
+B,TRUE,20,5526,5221.5,14.5,10.5,position_evaluable
+A,FALSE,3,11109,1305,29,1,dispersion_evaluable
+A,TRUE,28,6318,3255,18.5,8.5,dispersion_evaluable
+B,TRUE,20,5526,5221.5,14.5,10.5,dispersion_evaluable

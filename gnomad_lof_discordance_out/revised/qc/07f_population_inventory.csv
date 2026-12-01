@@ -1,0 +1,5 @@
+group,positional_variant_class,n_variants,n_genes
+Background,Frameshift indel,5640,318
+Background,Stop-gained SNV,2523,298
+Discordant,Frameshift indel,1334,32
+Discordant,Stop-gained SNV,766,32

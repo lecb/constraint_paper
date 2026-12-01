@@ -1,0 +1,3 @@
+group,n_original_genes,n_stop_gained_evaluable,n_synonymous_evaluable,n_reference_evaluable,n_genes_with_incomplete_synonymous,n_synonymous_validated,n_synonymous_unresolved
+Background,328,292,328,292,0,177455,0
+Discordant,32,32,32,32,0,36320,0

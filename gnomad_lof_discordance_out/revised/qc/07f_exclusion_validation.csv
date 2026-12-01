@@ -1,0 +1,7 @@
+group,position_status,expected_n,n_variants,exact_match
+Background,Missing HGVS protein annotation,80,80,TRUE
+Discordant,Missing HGVS protein annotation,30,30,TRUE
+Background,Uncertain initiation-associated annotation,9,9,TRUE
+Background,Native stop retained,8,8,TRUE
+Background,Native termination codon alteration,12,12,TRUE
+Discordant,Native termination codon alteration,2,2,TRUE

@@ -1,0 +1,3 @@
+group,protein_position_format,CDS_position_format,n_variants
+Background,Single integer,Single integer,2203
+Discordant,Single integer,Single integer,709

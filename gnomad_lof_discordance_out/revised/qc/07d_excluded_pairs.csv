@@ -1,0 +1,4 @@
+design,pair_id,D_gene,B_gene,D_n_stop_gained,B_n_stop_gained,position_evaluable,dispersion_evaluable
+A,A_08,COL2A1,AP2M1,8,1,TRUE,FALSE
+A,A_17,PRKDC,RPL17,29,1,TRUE,FALSE
+A,A_30,ZFHX3,IGF2BP1,39,1,TRUE,FALSE

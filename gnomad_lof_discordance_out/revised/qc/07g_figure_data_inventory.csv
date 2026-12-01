@@ -1,0 +1,15 @@
+output,n_rows
+Figure_S06a_pooled_ecdf.csv,5760
+Figure_S06b_gene_weighted_ecdf.csv,5760
+Figure_S06c_delta_cdf.csv,5760
+Figure_S06d_f_gene_positions.csv,324
+Figure_S06d_f_comparison_statistics.csv,3
+Figure_S07a_rarefied_IQR.csv,606
+Figure_S07a_rarefaction_statistics.csv,4
+Figure_S07b_pairwise_distance.csv,285
+Figure_S07b_pairwise_statistics.csv,1
+Figure_S07c_matched_positions.csv,8
+Figure_S07d_synonymous_reference.csv,648
+Figure_S07d_reference_statistics.csv,2
+Figure_S07e_f_extended_positions.csv,1035
+Figure_S07e_f_extended_statistics.csv,6

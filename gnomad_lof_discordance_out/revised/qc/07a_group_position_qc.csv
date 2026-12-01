@@ -1,0 +1,3 @@
+group,n_stop_gained,n_protein_position_available,n_CDS_position_available,n_HGVS_position_available,n_protein_CDS_agreement,n_protein_HGVS_agreement,n_validated,n_unresolved,proportion_validated
+Background,2203,2203,2203,2203,2203,2203,2203,0,1
+Discordant,709,709,709,709,709,709,709,0,1
