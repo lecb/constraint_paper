@@ -1,0 +1,4 @@
+table,n_rows,n_columns,n_fields_verified,values_verified
+Table_S10_constraint_count_reconciliation.csv,360,13,13,TRUE
+Table_S11_primary_variant_characteristics.csv,16,5,5,TRUE
+Table_S12_gene_level_variant_comparisons.csv,11,16,16,TRUE

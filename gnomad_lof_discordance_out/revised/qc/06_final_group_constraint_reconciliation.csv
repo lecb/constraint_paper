@@ -1,0 +1,3 @@
+group,n_genes,frozen_plof,reconstructed_plof,plof_exact_genes,frozen_synonymous,reconstructed_synonymous,synonymous_exact_genes,both_counts_exact_genes,zero_plof_genes
+Background,328,3342,3342,328,177455,177455,328,328,19
+Discordant,32,1052,1052,32,36320,36320,32,32,0

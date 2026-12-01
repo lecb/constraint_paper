@@ -1,0 +1,2 @@
+n_genes,n_discordant,n_background,n_completed,n_failed,n_intervals,n_batches,n_candidate_records,n_distinct_genomic_variants,n_pilot_records_recovered,n_original_annotation_fields,n_duplicate_gene_variant_keys,complete_extraction_verified,final_analytical_eligibility_applied
+360,32,328,360,0,7442,910,305960,305960,5106,63,0,TRUE,FALSE

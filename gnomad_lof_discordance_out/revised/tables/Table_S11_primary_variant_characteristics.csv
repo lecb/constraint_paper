@@ -1,0 +1,17 @@
+group,characteristic,n_variants,denominator,proportion
+Background,n_stop_gained,2203,3342,0.6591861160981448
+Discordant,n_stop_gained,709,1052,0.6739543726235742
+Background,n_splice_acceptor,619,3342,0.18521843207660083
+Discordant,n_splice_acceptor,183,1052,0.17395437262357413
+Background,n_splice_donor,520,3342,0.15559545182525433
+Discordant,n_splice_donor,160,1052,0.1520912547528517
+Background,n_essential_splice,1139,3342,0.3408138839018552
+Discordant,n_essential_splice,343,1052,0.32604562737642584
+Background,n_singletons,2687,3342,0.8040095751047277
+Discordant,n_singletons,838,1052,0.7965779467680608
+Background,n_doubletons,345,3342,0.10323159784560143
+Discordant,n_doubletons,117,1052,0.1112167300380228
+Background,n_flagged,225,3342,0.06732495511669659
+Discordant,n_flagged,72,1052,0.06844106463878327
+Background,n_homozygous_variants,3,3342,8.976660682226212e-4
+Discordant,n_homozygous_variants,0,1052,0

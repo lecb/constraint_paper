@@ -1,0 +1,2 @@
+n_table_genes,n_original_columns,n_final_columns,n_same_transcript,n_different_transcript,original_identification_metrics_preserved,representative_variant_counts_verified,transcript_populations_explicitly_labelled,original_table_backup_preserved,table1_update_complete
+15,8,16,3,12,TRUE,TRUE,TRUE,TRUE,TRUE

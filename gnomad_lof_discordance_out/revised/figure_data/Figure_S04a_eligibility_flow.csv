@@ -1,0 +1,11 @@
+stage,n_records
+Archived candidate records,305960
+Provisional rare PASS positive-AC SNVs,236559
+Excluded before coverage annotation,69401
+Provisional HC pLoF SNVs,5398
+Provisional synonymous SNVs,231161
+HC pLoF excluded below 30x,1004
+Synonymous excluded below 30x,13021
+Synonymous mixed consequences excluded,4365
+Final HC pLoF SNVs,4394
+Final synonymous SNVs,213775

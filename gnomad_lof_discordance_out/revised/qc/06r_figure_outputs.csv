@@ -1,0 +1,5 @@
+figure,output_file,format,width_inches,height_inches,file_size_bytes
+Figure_S04_variant_reconstruction,gnomad_lof_discordance_out/revised/figures/Figure_S04_variant_reconstruction.pdf,PDF,12,10,32137
+Figure_S04_variant_reconstruction,gnomad_lof_discordance_out/revised/figures/Figure_S04_variant_reconstruction.png,PNG,12,10,782664
+Figure_S05_variant_characteristics,gnomad_lof_discordance_out/revised/figures/Figure_S05_variant_characteristics.pdf,PDF,12,8.5,97830
+Figure_S05_variant_characteristics,gnomad_lof_discordance_out/revised/figures/Figure_S05_variant_characteristics.png,PNG,12,8.5,1538158
