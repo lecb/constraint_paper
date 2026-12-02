@@ -1,0 +1,3 @@
+dataset,n_variants,n_grpmax_present,n_grpmax_missing,n_recognised_labels,n_unrecognised_labels,n_evaluable_matches,n_exact_matches,n_disagreements
+Overall,218169,207844,10325,207844,0,207844,207844,0
+Non_UKB,218169,157572,60597,157572,0,157572,157572,0

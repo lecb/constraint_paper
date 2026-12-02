@@ -1,0 +1,13 @@
+variant_class,metric,n_variants,n_evaluable,n_missing,n_exact,n_nonzero_difference,maximum_absolute_difference
+Synonymous,AC,213775,213775,0,213775,0,0
+pLoF,AC,4394,4394,0,4394,0,0
+Synonymous,AN,213775,213775,0,213775,0,0
+pLoF,AN,4394,4394,0,4394,0,0
+Synonymous,nhomalt,213775,213775,0,213775,0,0
+pLoF,nhomalt,4394,4394,0,4394,0,0
+Synonymous,AC_non_ukb,213775,213775,0,213775,0,0
+pLoF,AC_non_ukb,4394,4394,0,4394,0,0
+Synonymous,AN_non_ukb,213775,213775,0,213775,0,0
+pLoF,AN_non_ukb,4394,4394,0,4394,0,0
+Synonymous,nhomalt_non_ukb,213775,213775,0,213775,0,0
+pLoF,nhomalt_non_ukb,4394,4394,0,4394,0,0

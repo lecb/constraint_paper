@@ -1,0 +1,3 @@
+group,n_variants,n_with_reference,n_without_reference,n_with_at_least_5_reference,n_genes
+Background,655,633,22,592,223
+Discordant,214,213,1,206,32

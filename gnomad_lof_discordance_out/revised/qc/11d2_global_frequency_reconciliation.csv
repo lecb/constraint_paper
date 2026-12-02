@@ -1,0 +1,5 @@
+variant_class,group,n_variants,n_AC_exact,n_AN_exact,n_AF_exact,n_nhomalt_exact,maximum_AF_difference
+Synonymous,Background,177455,177455,177455,177455,177455,0
+Synonymous,Discordant,36320,36320,36320,36320,36320,0
+pLoF,Background,3342,3342,3342,3342,3342,0
+pLoF,Discordant,1052,1052,1052,1052,1052,0

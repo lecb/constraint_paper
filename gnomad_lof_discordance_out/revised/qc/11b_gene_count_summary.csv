@@ -1,0 +1,13 @@
+design,group,n_genes,n_plof_retained,n_syn_retained,n_genes_zero_plof,n_genes_zero_syn,n_genes_losing_all_plof,median_plof_retained,median_syn_retained
+Baseline,Background,328,3342,177455,19,0,0,8,429
+Baseline,Discordant,32,1052,36320,0,0,0,29,1037.5
+Combined_conservative,Background,328,3026,171520,26,6,7,7,420
+Combined_conservative,Discordant,32,961,35606,0,0,0,25.5,1012
+No_LOFTEE_flags,Background,328,3117,177455,22,0,3,7,429
+No_LOFTEE_flags,Discordant,32,980,36320,0,0,0,26.5,1037.5
+No_lcr,Background,328,3317,176392,19,0,0,8,424.5
+No_lcr,Discordant,32,1041,35930,0,0,0,29,1037
+No_segdup,Background,328,3271,172569,23,6,4,7.5,420
+No_segdup,Discordant,32,1041,35996,0,0,0,29,1012.5
+No_technical_regions,Background,328,3246,171520,23,6,4,7,420
+No_technical_regions,Discordant,32,1030,35606,0,0,0,29,1012

@@ -1,0 +1,11 @@
+design,group,n_genes,n_plof_retained,n_syn_retained,median_plof_retained,median_syn_retained,n_zero_plof,n_zero_syn,n_genes_losing_all_plof
+Baseline,Background,328,3342,177455,8,429,19,0,0
+Baseline,Discordant,32,1052,36320,29,1037.5,0,0,0
+Minimum_AN_rare,Background,328,3338,173653,8,415,19,0,0
+Minimum_AN_rare,Discordant,32,1052,35526,29,1011,0,0,0
+Nine_category_rare,Background,328,3338,173344,8,414.5,19,0,0
+Nine_category_rare,Discordant,32,1052,35462,29,1008,0,0,0
+Non_UKB_observed,Background,328,2226,136233,5,323.5,26,0,7
+Non_UKB_observed,Discordant,32,705,27820,20,801,0,0,0
+Non_UKB_rare_observed,Background,328,2226,136008,5,323.5,26,0,7
+Non_UKB_rare_observed,Discordant,32,705,27770,20,799,0,0,0

@@ -1,0 +1,5 @@
+group,n_variants,reference,n_evaluable,percent_evaluable,reference_label,count_label
+Background,655,n_with_reference,633,96.6412213740458,At least one reference variant,633/655
+Background,655,n_with_at_least_5_reference,592,90.38167938931298,At least five reference variants,592/655
+Discordant,214,n_with_reference,213,99.53271028037383,At least one reference variant,213/214
+Discordant,214,n_with_at_least_5_reference,206,96.26168224299066,At least five reference variants,206/214

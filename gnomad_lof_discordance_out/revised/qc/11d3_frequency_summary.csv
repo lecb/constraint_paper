@@ -1,0 +1,5 @@
+variant_class,group,n_variants,n_published_grpmax_missing,n_published_grpmax_above_threshold,n_nine_AF_above_threshold,n_min_AN_AF_above_threshold,n_min_AN_AF_unavailable,n_non_ukb_observed,n_non_ukb_rare_observed,median_max_nine_AF,median_max_min_AN_AF
+Synonymous,Background,177455,8187,3548,4111,3802,0,136233,136008,1.6557387906483872e-5,1.6557387906483872e-5
+Synonymous,Discordant,36320,1640,756,858,794,0,27820,27770,1.6557387906483872e-5,1.5289832261743967e-5
+pLoF,Background,3342,391,3,4,4,0,2226,2226,1.7985482118833678e-6,1.1604147650832197e-6
+pLoF,Discordant,1052,107,0,0,0,0,705,705,9.280579935194851e-7,9.27027204877078e-7

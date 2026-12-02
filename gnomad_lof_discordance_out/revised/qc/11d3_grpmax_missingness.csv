@@ -1,0 +1,5 @@
+variant_class,group,n_variants,n_grpmax_missing,n_missing_with_zero_six_AC,n_missing_with_positive_six_AC,n_present_with_zero_six_AC,n_present_not_matching_six_max,n_non_ukb_grpmax_missing,n_non_ukb_missing_AC_zero,n_non_ukb_missing_AC_positive,n_non_ukb_missing_positive_six_AC,n_non_ukb_present_not_matching_six_max
+Synonymous,Background,177455,8187,8187,0,0,0,48611,41222,7389,0,0
+Synonymous,Discordant,36320,1640,1640,0,0,0,10051,8500,1551,0,0
+pLoF,Background,3342,391,391,0,0,0,1485,1116,369,0,0
+pLoF,Discordant,1052,107,107,0,0,0,450,347,103,0,0

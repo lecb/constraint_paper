@@ -1,0 +1,2 @@
+n_designs,n_frozen_genes,n_models,n_gene_model_records,n_zero_synonymous_records,n_unpaired_comparisons,n_matched_comparisons,n_matched_pair_records,n_frozen_pairs,baseline_reproduced,n_matched_baseline_reconciled,n_ancestry_frequency_excluded_plof,n_supplementary_tables,original_inputs_unchanged,gene_membership_changed,new_matching_performed,new_variant_retrieval,population_burden_sensitivity_complete
+5,360,5,1800,0,20,40,1020,51,TRUE,8,4,3,TRUE,FALSE,FALSE,FALSE,TRUE

@@ -1,0 +1,2 @@
+n_existing_models_reused,n_sensitivity_designs,n_frozen_matched_pairs,n_comparisons,n_full_model_comparisons_reconciled,n_pair_data_records,all_pairs_retained,original_input_unchanged,new_regression_models_fitted,new_matching_performed,matched_model_influence_complete
+12,6,51,48,24,1224,TRUE,TRUE,FALSE,FALSE,TRUE

@@ -1,0 +1,15 @@
+panel,path,n_rows,exists,size_bytes
+S14a,gnomad_lof_discordance_out/revised/figure_data/Figure_S14a_data.csv,12,TRUE,1287
+S14b,gnomad_lof_discordance_out/revised/figure_data/Figure_S14b_data.csv,24,TRUE,2616
+S14c,gnomad_lof_discordance_out/revised/figure_data/Figure_S14c_data.csv,12,TRUE,2613
+S14d,gnomad_lof_discordance_out/revised/figure_data/Figure_S14d_data.csv,12,TRUE,4694
+S14e,gnomad_lof_discordance_out/revised/figure_data/Figure_S14e_data.csv,12,TRUE,2774
+S14f,gnomad_lof_discordance_out/revised/figure_data/Figure_S14f_data.csv,12,TRUE,2709
+S15a,gnomad_lof_discordance_out/revised/figure_data/Figure_S15a_data.csv,36,TRUE,5442
+S15b,gnomad_lof_discordance_out/revised/figure_data/Figure_S15b_data.csv,18,TRUE,5113
+S15c,gnomad_lof_discordance_out/revised/figure_data/Figure_S15c_data.csv,4,TRUE,482
+S15d,gnomad_lof_discordance_out/revised/figure_data/Figure_S15d_data.csv,4,TRUE,1125
+S16a,gnomad_lof_discordance_out/revised/figure_data/Figure_S16a_data.csv,20,TRUE,2023
+S16b,gnomad_lof_discordance_out/revised/figure_data/Figure_S16b_data.csv,5,TRUE,2003
+S16c,gnomad_lof_discordance_out/revised/figure_data/Figure_S16c_data.csv,10,TRUE,2603
+S16d,gnomad_lof_discordance_out/revised/figure_data/Figure_S16d_data.csv,16,TRUE,1071

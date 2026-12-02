@@ -1,0 +1,21 @@
+variant_class,group,design,n_original,n_retained,n_removed,proportion_retained,design_label,retained_percent
+Synonymous,Background,Baseline,177455,177455,0,1,Baseline,100
+Synonymous,Discordant,Baseline,36320,36320,0,1,Baseline,100
+pLoF,Background,Baseline,3342,3342,0,1,Baseline,100
+pLoF,Discordant,Baseline,1052,1052,0,1,Baseline,100
+Synonymous,Background,Nine_category_rare,177455,173344,4111,0.9768335634386183,Nine-category rarity,97.68335634386183
+Synonymous,Discordant,Nine_category_rare,36320,35462,858,0.9763766519823789,Nine-category rarity,97.63766519823788
+pLoF,Background,Nine_category_rare,3342,3338,4,0.9988031119090365,Nine-category rarity,99.88031119090365
+pLoF,Discordant,Nine_category_rare,1052,1052,0,1,Nine-category rarity,100
+Synonymous,Background,Minimum_AN_rare,177455,173653,3802,0.9785748499619622,Minimum-AN rarity,97.85748499619622
+Synonymous,Discordant,Minimum_AN_rare,36320,35526,794,0.9781387665198238,Minimum-AN rarity,97.81387665198238
+pLoF,Background,Minimum_AN_rare,3342,3338,4,0.9988031119090365,Minimum-AN rarity,99.88031119090365
+pLoF,Discordant,Minimum_AN_rare,1052,1052,0,1,Minimum-AN rarity,100
+Synonymous,Background,Non_UKB_observed,177455,136233,41222,0.7677044884618636,Non-UKB observed,76.77044884618635
+Synonymous,Discordant,Non_UKB_observed,36320,27820,8500,0.7659691629955947,Non-UKB observed,76.59691629955947
+pLoF,Background,Non_UKB_observed,3342,2226,1116,0.6660682226211849,Non-UKB observed,66.6068222621185
+pLoF,Discordant,Non_UKB_observed,1052,705,347,0.6701520912547528,Non-UKB observed,67.01520912547528
+Synonymous,Background,Non_UKB_rare_observed,177455,136008,41447,0.7664365613817588,Non-UKB rare observed,76.64365613817587
+Synonymous,Discordant,Non_UKB_rare_observed,36320,27770,8550,0.7645925110132159,Non-UKB rare observed,76.45925110132158
+pLoF,Background,Non_UKB_rare_observed,3342,2226,1116,0.6660682226211849,Non-UKB rare observed,66.6068222621185
+pLoF,Discordant,Non_UKB_rare_observed,1052,705,347,0.6701520912547528,Non-UKB rare observed,67.01520912547528

@@ -1,0 +1,17 @@
+gene,variant_id,frequency_definition,frequency,frequency_label
+JAK1,1:64873439:G:T,AF,1.56649e-4,Global
+JAK1,1:64873439:G:T,AF_grpmax,0.002365,Published grpmax
+JAK1,1:64873439:G:T,max_nine_AF,0.002364998029168309,Nine-category maximum
+JAK1,1:64873439:G:T,max_min_AN_AF,0.002364998029168309,Minimum-AN maximum
+SETD2,3:47163906:G:A,AF,3.95935e-5,Global
+SETD2,3:47163906:G:A,AF_grpmax,0.00218182,Published grpmax
+SETD2,3:47163906:G:A,max_nine_AF,0.002181818181818182,Nine-category maximum
+SETD2,3:47163906:G:A,max_min_AN_AF,0.002181818181818182,Minimum-AN maximum
+TP63,3:189737739:G:C,AF,3.55799e-5,Global
+TP63,3:189737739:G:C,AF_grpmax,5.397e-6,Published grpmax
+TP63,3:189737739:G:C,max_nine_AF,0.0015309246785058174,Nine-category maximum
+TP63,3:189737739:G:C,max_min_AN_AF,0.0015309246785058174,Minimum-AN maximum
+CDK12,17:39470877:A:G,AF,5.12638e-4,Global
+CDK12,17:39470877:A:G,AF_grpmax,0.00153905,Published grpmax
+CDK12,17:39470877:A:G,max_nine_AF,0.0015390534821085034,Nine-category maximum
+CDK12,17:39470877:A:G,max_min_AN_AF,0.0013614703880190605,Minimum-AN maximum

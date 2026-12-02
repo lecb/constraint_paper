@@ -1,0 +1,12 @@
+variant_class,group,LoF_flags,n_variants
+Synonymous,Background,,177455
+Synonymous,Discordant,,36320
+pLoF,Background,,3117
+pLoF,Background,NAGNAG_SITE,84
+pLoF,Background,NON_CAN_SPLICE,16
+pLoF,Background,PHYLOCSF_UNLIKELY_ORF,1
+pLoF,Background,PHYLOCSF_WEAK,124
+pLoF,Discordant,,980
+pLoF,Discordant,NAGNAG_SITE,20
+pLoF,Discordant,NON_CAN_SPLICE,3
+pLoF,Discordant,PHYLOCSF_WEAK,49

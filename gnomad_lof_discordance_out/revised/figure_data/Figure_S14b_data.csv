@@ -1,0 +1,25 @@
+variant_class,group,design,n_original,n_retained,n_excluded,proportion_retained,AC_original,AC_retained,design_label,retained_percent
+Synonymous,Background,Baseline,177455,177455,0,1,2991917,2991917,Baseline,100
+Synonymous,Discordant,Baseline,36320,36320,0,1,610130,610130,Baseline,100
+pLoF,Background,Baseline,3342,3342,0,1,9061,9061,Baseline,100
+pLoF,Discordant,Baseline,1052,1052,0,1,1729,1729,Baseline,100
+Synonymous,Background,No_segdup,177455,172569,4886,0.9724662590515906,2991917,2898865,No segdup,97.24662590515905
+Synonymous,Discordant,No_segdup,36320,35996,324,0.991079295154185,610130,604136,No segdup,99.1079295154185
+pLoF,Background,No_segdup,3342,3271,71,0.978755236385398,9061,8928,No segdup,97.87552363853979
+pLoF,Discordant,No_segdup,1052,1041,11,0.9895437262357415,1729,1709,No segdup,98.95437262357414
+Synonymous,Background,No_lcr,177455,176392,1063,0.9940097489504381,2991917,2973003,No LCR,99.40097489504382
+Synonymous,Discordant,No_lcr,36320,35930,390,0.989262114537445,610130,600057,No LCR,98.9262114537445
+pLoF,Background,No_lcr,3342,3317,25,0.9925194494314782,9061,8425,No LCR,99.25194494314782
+pLoF,Discordant,No_lcr,1052,1041,11,0.9895437262357415,1729,1717,No LCR,98.95437262357414
+Synonymous,Background,No_technical_regions,177455,171520,5935,0.9665549012425685,2991917,2880017,No technical regions,96.65549012425684
+Synonymous,Discordant,No_technical_regions,36320,35606,714,0.98034140969163,610130,594063,No technical regions,98.03414096916299
+pLoF,Background,No_technical_regions,3342,3246,96,0.9712746858168761,9061,8292,No technical regions,97.12746858168761
+pLoF,Discordant,No_technical_regions,1052,1030,22,0.9790874524714829,1729,1697,No technical regions,97.90874524714829
+Synonymous,Background,No_LOFTEE_flags,177455,177455,0,1,2991917,2991917,No LOFTEE flags,100
+Synonymous,Discordant,No_LOFTEE_flags,36320,36320,0,1,610130,610130,No LOFTEE flags,100
+pLoF,Background,No_LOFTEE_flags,3342,3117,225,0.9326750448833034,9061,6829,No LOFTEE flags,93.26750448833035
+pLoF,Discordant,No_LOFTEE_flags,1052,980,72,0.9315589353612167,1729,1610,No LOFTEE flags,93.15589353612167
+Synonymous,Background,Combined_conservative,177455,171520,5935,0.9665549012425685,2991917,2880017,Combined conservative,96.65549012425684
+Synonymous,Discordant,Combined_conservative,36320,35606,714,0.98034140969163,610130,594063,Combined conservative,98.03414096916299
+pLoF,Background,Combined_conservative,3342,3026,316,0.9054458408138839,9061,6674,Combined conservative,90.5445840813884
+pLoF,Discordant,Combined_conservative,1052,961,91,0.9134980988593155,1729,1582,Combined conservative,91.34980988593155

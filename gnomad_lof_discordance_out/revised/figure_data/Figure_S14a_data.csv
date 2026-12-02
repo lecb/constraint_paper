@@ -1,0 +1,13 @@
+variant_class,group,n_variants,annotation,proportion,percent,annotation_label
+Synonymous,Background,177455,proportion_segdup,0.027533740948409456,2.7533740948409458,Segmental duplication
+Synonymous,Background,177455,proportion_lcr,0.005990251049561861,0.5990251049561861,Low complexity
+Synonymous,Background,177455,proportion_either_region,0.033445098757431464,3.3445098757431464,Either region
+Synonymous,Discordant,36320,proportion_segdup,0.008920704845814979,0.8920704845814978,Segmental duplication
+Synonymous,Discordant,36320,proportion_lcr,0.010737885462555066,1.0737885462555066,Low complexity
+Synonymous,Discordant,36320,proportion_either_region,0.019658590308370045,1.9658590308370045,Either region
+pLoF,Background,3342,proportion_segdup,0.021244763614602036,2.1244763614602036,Segmental duplication
+pLoF,Background,3342,proportion_lcr,0.007480550568521843,0.7480550568521843,Low complexity
+pLoF,Background,3342,proportion_either_region,0.02872531418312388,2.872531418312388,Either region
+pLoF,Discordant,1052,proportion_segdup,0.010456273764258554,1.0456273764258555,Segmental duplication
+pLoF,Discordant,1052,proportion_lcr,0.010456273764258554,1.0456273764258555,Low complexity
+pLoF,Discordant,1052,proportion_either_region,0.02091254752851711,2.091254752851711,Either region

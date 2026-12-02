@@ -1,0 +1,5 @@
+table,path,n_rows,exists,reconciled
+S45,gnomad_lof_discordance_out/revised/tables/Table_S45_technical_variant_retention.csv,24,TRUE,TRUE
+S46,gnomad_lof_discordance_out/revised/tables/Table_S46_population_variant_retention.csv,20,TRUE,TRUE
+S47,gnomad_lof_discordance_out/revised/tables/Table_S47_ancestry_frequency_excluded_variants.csv,36,TRUE,TRUE
+S48,gnomad_lof_discordance_out/revised/tables/Table_S48_homozygote_ancestry_annotations.csv,27,TRUE,TRUE

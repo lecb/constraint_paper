@@ -1,0 +1,2 @@
+n_observed_alleles,n_singletons,n_non_singletons,n_non_singleton_plof,n_ancestry_categories,n_singleton_comparisons,n_breadth_gene_records,n_breadth_comparisons,n_supplementary_tables,original_inputs_unchanged,new_variant_retrieval,gene_membership_changed,ancestry_representation_complete
+218169,97348,120821,869,9,18,360,4,4,TRUE,FALSE,FALSE,TRUE
