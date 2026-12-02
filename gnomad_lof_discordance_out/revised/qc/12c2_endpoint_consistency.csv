@@ -1,0 +1,12 @@
+check,passed
+HI3 implies HI2plus,TRUE
+HI2plus implies evaluated HI,TRUE
+Established G2P implies broader G2P,TRUE
+Monoallelic implies established G2P,TRUE
+Biallelic implies established G2P,TRUE
+Monoallelic LoF implies monoallelic G2P,TRUE
+Monoallelic GOF/DN implies monoallelic G2P,TRUE
+Evidence-supported LoF implies LoF,TRUE
+Evidence-supported GOF/DN implies GOF/DN,TRUE
+Green PanelApp implies panel annotation,TRUE
+Current-RD green implies primary green,TRUE

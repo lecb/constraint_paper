@@ -1,0 +1,2 @@
+n_frozen_pairs,n_design_A_pairs,n_design_B_pairs,n_endpoints,n_matched_comparisons,n_pair_endpoint_records,n_count_reconciliations,n_OR_estimable,n_biallelic_genes,n_biallelic_gene_disease_records,supplementary_table_reconciled,original_inputs_unchanged,new_matching_performed,regression_models_fitted,new_resource_retrieval,matched_clinical_enrichment_complete
+51,31,20,9,18,459,18,18,6,14,TRUE,TRUE,FALSE,FALSE,FALSE,TRUE

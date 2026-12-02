@@ -1,0 +1,26 @@
+disease_group,n_panels,n_reported_gene_entities
+Endocrinology,34,767
+Neurology,33,11168
+Metabolic,30,1098
+Haematology,25,498
+Inherited cancer,23,170
+Cardiology,17,3480
+Dermatology,16,707
+Mitochondrial,15,1086
+Immunology,13,671
+Musculoskeletal,13,1777
+Ophthalmology,12,1404
+Respiratory,11,303
+Renal,10,1034
+Gastrohepatology,9,240
+,8,3666
+Developmental disorders,3,17004
+Neurology and neurodevelopmental disorders,3,237
+Ciliopathies,2,154
+Lipids,2,16
+Audiology,1,441
+Fetal (including NIPD),1,2607
+Metabolic disorders,1,118
+Multispecialty,1,342
+Renal and urinary tract disorders,1,77
+Tumour syndromes,1,121

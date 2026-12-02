@@ -1,0 +1,3 @@
+comparison,n_a,n_b,n_shared,n_a_only,n_b_only,n_symbol_disagreements,n_HI_disagreements,n_TS_disagreements
+Original versus repeated GRCh38,1541,1541,1541,0,0,0,0,0
+Repeated GRCh38 versus GRCh37,1541,1541,1541,0,0,0,0,0

@@ -1,0 +1,2 @@
+n_resources,n_clingen_records,n_g2p_records,n_clingen_columns,n_g2p_columns,n_clingen_parsing_problems,n_g2p_parsing_problems,raw_checksums_verified,primary_input_unchanged,gene_membership_changed,gene_matching_performed,enrichment_tests_performed,disease_resource_inspection_complete
+2,1541,3860,23,24,0,0,TRUE,TRUE,FALSE,FALSE,FALSE,TRUE

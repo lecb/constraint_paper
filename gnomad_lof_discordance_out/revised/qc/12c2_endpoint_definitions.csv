@@ -1,0 +1,10 @@
+endpoint,field,priority
+Established G2P association,G2P_established,Primary
+Sufficient ClinGen HI evidence,HI3,Primary
+Broader G2P association,G2P_broader,Sensitivity
+Some or sufficient ClinGen HI evidence,HI2plus,Sensitivity
+Established autosomal monoallelic association,G2P_monoallelic,Secondary
+Established autosomal biallelic association,G2P_biallelic,Secondary
+Established autosomal monoallelic LoF association,G2P_monoallelic_LoF,Secondary
+Established autosomal monoallelic GOF/DN association,G2P_monoallelic_GOF_DN,Secondary
+PanelApp green association,PanelApp_green,Secondary

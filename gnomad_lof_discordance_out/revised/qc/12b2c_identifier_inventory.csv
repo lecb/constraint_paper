@@ -1,0 +1,11 @@
+population,field,n_records,n_present,n_missing,n_distinct_present
+All gene entities,gene_symbol,49186,49186,0,5707
+All gene entities,hgnc_symbol,49186,49186,0,5706
+All gene entities,hgnc_id,49186,49186,0,5706
+All gene entities,ensembl_GRCh38,49186,49163,23,5691
+All gene entities,ensembl_GRCh37,49186,49161,25,5689
+Green gene entities,gene_symbol,30788,30788,0,4202
+Green gene entities,hgnc_symbol,30788,30788,0,4202
+Green gene entities,hgnc_id,30788,30788,0,4202
+Green gene entities,ensembl_GRCh38,30788,30788,0,4202
+Green gene entities,ensembl_GRCh37,30788,30786,2,4201

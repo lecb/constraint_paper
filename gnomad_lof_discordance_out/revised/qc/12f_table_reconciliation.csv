@@ -1,0 +1,8 @@
+table,path,n_rows,reconciled
+S49,gnomad_lof_discordance_out/revised/tables/Table_S49_primary_gene_clinical_evidence.csv,360,TRUE
+S50,gnomad_lof_discordance_out/revised/tables/Table_S50_clinical_evidence_enrichment.csv,9,TRUE
+S51,gnomad_lof_discordance_out/revised/tables/Table_S51_conditional_curation_comparisons.csv,6,TRUE
+S52,gnomad_lof_discordance_out/revised/tables/Table_S52_clinical_annotation_coverage.csv,18,TRUE
+S53,gnomad_lof_discordance_out/revised/tables/Table_S53_clingen_score_categories.csv,16,TRUE
+S54,gnomad_lof_discordance_out/revised/tables/Table_S54_clinical_evidence_overlap.csv,9,TRUE
+S55,gnomad_lof_discordance_out/revised/tables/Table_S55_matched_clinical_enrichment.csv,18,TRUE

@@ -1,0 +1,7 @@
+hgnc_id,approved_symbol,status,locus_group,locus_type,ensembl_id,entrez_id,previous_symbols,alias_symbols
+HGNC:31430,LINC00595,Approved,non-coding RNA,"RNA, long non-coding",ENSG00000230417,414243,C10orf101,NA
+HGNC:45111,LINC00856,Approved,non-coding RNA,"RNA, long non-coding",ENSG00000230417,100132987,NA,NA
+HGNC:40636,SLC2A9-AS1,Approved,non-coding RNA,"RNA, long non-coding",ENSG00000250413,105374476,NA,NA
+HGNC:59109,SLC2A9-AS3,Approved,non-coding RNA,"RNA, long non-coding",ENSG00000250413,124900664,NA,NA
+HGNC:3028,DRD5P2,Approved,pseudogene,pseudogene,ENSG00000175658,1818,NA,NA
+HGNC:59179,DRD5P3,Approved,pseudogene,pseudogene,ENSG00000175658,101060524,NA,NA

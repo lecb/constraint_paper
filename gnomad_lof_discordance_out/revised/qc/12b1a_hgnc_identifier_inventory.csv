@@ -1,0 +1,7 @@
+field,n_records,n_present,n_missing,n_distinct_present,n_duplicate_present
+hgnc_id,45585,45585,0,45585,0
+symbol,45585,45585,0,45585,0
+ensembl_gene_id,45585,42926,2659,42923,3
+entrez_id,45585,44611,974,44611,0
+prev_symbol,45585,12720,32865,12675,45
+alias_symbol,45585,22680,22905,22611,69

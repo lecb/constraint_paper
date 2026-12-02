@@ -1,0 +1,4 @@
+resource,n_records,n_unique_gene_ids,first_gene,last_gene,n_HI3
+Original_GRCh38,1541,1541,A4GALT,ZWILCH,424
+Verification_GRCh38,1541,1541,A4GALT,ZWILCH,424
+Verification_GRCh37,1541,1541,A4GALT,ZWILCH,424

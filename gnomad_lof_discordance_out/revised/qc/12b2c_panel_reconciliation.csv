@@ -1,0 +1,286 @@
+panel_id,panel_name,version,expected_genes,returned_genes,reported_genes,expected_strs,returned_strs,expected_regions,returned_regions,retrieval_origin,id_matches,version_matches,signedoff_date_matches,gene_count_exact,str_count_exact,region_count_exact
+3,Stickler syndrome,4.11,11,11,11,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+9,Differences in sex development,4.22,70,70,70,0,0,2,2,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+13,Brugada syndrome and cardiac sodium channel disease,3.17,23,23,23,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+25,Congenital disorders of glycosylation,7.0,118,118,118,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+31,Congenital hypothyroidism,4.0,35,35,35,0,0,3,3,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+49,Hypertrophic cardiomyopathy,6.3,82,82,82,1,1,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+53,Ehlers Danlos syndrome with a likely monogenic cause,4.16,83,83,83,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+65,Primary lymphoedema,5.2,60,60,60,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+66,Rhabdomyolysis and metabolic muscle disorders,5.4,73,73,73,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+76,Long QT syndrome,3.14,23,23,23,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+77,"Xeroderma pigmentosum, Trichothiodystrophy or Cockayne syndrome",3.8,21,21,21,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+78,Holoprosencephaly,6.3,26,26,26,0,0,1,1,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+79,Paediatric motor neuronopathies,3.9,39,39,39,2,2,5,5,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+81,Clefting,7.8,313,313,313,0,0,6,6,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+83,Membranoproliferative glomerulonephritis including C3 glomerulopathy,3.14,9,9,9,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+96,Malformations of cortical development,7.0,125,125,125,0,0,1,1,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+98,Segmental overgrowth disorders - Deep sequencing,5.2,20,20,20,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+99,Haematuria,2.19,8,8,8,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+105,Pneumothorax - familial,3.7,35,35,35,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+106,Proteinuric renal disease,6.13,111,111,111,0,0,1,1,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+112,Mitochondrial disorders,10.18,494,494,494,2,2,1,1,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+123,Hereditary haemorrhagic telangiectasia,3.8,15,15,15,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+126,Monogenic hearing loss,6.34,441,441,441,0,0,1,1,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+130,Severe early-onset obesity,7.0,48,48,48,0,0,3,3,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+134,Arrhythmogenic right ventricular cardiomyopathy,3.17,20,20,20,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+139,Atypical haemolytic uraemic syndrome,3.10,15,15,15,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+143,Inherited ovarian cancer (without breast cancer),5.2,27,27,27,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+145,Congenital adrenal hypoplasia,5.5,23,23,23,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+147,Cerebral vascular malformations,5.2,115,115,115,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+149,Nephrocalcinosis or nephrolithiasis,6.2,51,51,51,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+157,Hereditary Erythrocytosis,3.2,17,17,17,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+162,Severe microcephaly,9.13,296,296,296,0,0,8,8,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+168,Rare syndromic craniosynostosis or isolated multisuture synostosis,7.0,197,197,197,0,0,2,2,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+179,Hydrocephalus,5.14,113,113,113,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+185,"Limb girdle muscular dystrophies, myofibrillar myopathies and distal myopathies",6.17,111,111,111,1,1,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+186,Optic neuropathy,6.46,105,105,105,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+193,Pulmonary arterial hypertension,4.14,24,24,24,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+196,Osteogenesis imperfecta,6.7,192,192,192,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+207,Congenital muscular dystrophy,7.26,65,65,65,1,1,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+214,Catecholaminergic polymorphic VT,5.5,10,10,10,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+224,Short QT syndrome,3.23,40,40,40,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+225,Congenital myopathy,7.77,149,149,149,2,2,3,3,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+230,Bilateral congenital or childhood onset cataracts,8.5,208,208,208,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+232,Congenital myaesthenic syndrome,6.2,36,36,36,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+236,Hyperthyroidism,3.7,8,8,8,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+243,Childhood solid tumours,5.0,121,121,121,0,0,1,1,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+258,Arthrogryposis,10.16,308,308,308,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+269,Amelogenesis imperfecta,4.37,46,46,46,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+283,Cystic kidney disease,8.0,77,77,77,0,0,2,2,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+285,Intellectual disability,11.0,2851,2851,2851,15,15,70,70,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+292,Renal tubulopathies,6.9,67,67,67,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+293,Neonatal diabetes,6.2,45,45,45,0,0,1,1,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+307,Retinal disorders,9.14,457,457,457,1,1,2,2,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+308,Congenital hyperinsulinism,3.9,24,24,24,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+309,Skeletal dysplasia,10.0,641,641,641,2,2,7,7,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+312,Familial hypoparathyroidism,3.6,10,10,10,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+384,Limb disorders,9.0,273,273,273,0,0,2,2,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+386,Pancreatitis,3.6,18,18,18,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+398,Primary immunodeficiency or monogenic inflammatory bowel disease,9.91,612,612,612,0,0,2,2,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+402,Early onset or syndromic epilepsy,9.56,912,912,912,4,4,19,19,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+465,Other rare neuromuscular disorders,31.135,510,510,510,9,9,8,8,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+466,Hereditary ataxia with onset in adulthood,8.0,253,253,253,19,19,4,4,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+467,Likely inborn error of metabolism,9.29,971,971,971,3,3,1,1,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+472,Monogenic diabetes,3.26,84,84,84,0,0,1,1,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+474,"Neurodegenerative disorders, adult onset",9.4,431,431,431,16,16,5,5,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+476,White matter disorders and cerebral calcification - narrow panel,7.0,246,246,246,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+477,Ataxia and cerebellar anomalies - narrow panel,8.0,307,307,307,16,16,4,4,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+478,Fetal anomalies,8.0,2607,2607,2607,3,3,1,1,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+479,Paediatric disorders - additional genes,7.0,74,74,74,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+480,Familial hyperparathyroidism or Hypocalciuric hypercalcaemia,3.10,11,11,11,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+482,Hypophosphataemia or rickets,4.4,18,18,18,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+483,Pituitary hormone deficiency,4.10,65,65,65,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+484,DDG2P,6.0,2458,2458,2458,1,1,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+486,Paediatric disorders,76.1,9821,9821,9821,25,25,111,111,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+487,Cystic renal disease,13.5,185,185,185,0,0,4,4,New download,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+488,"Hereditary ataxia and cerebellar anomalies, childhood onset",23.32,520,520,520,16,16,4,4,New download,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+490,Hypotonic infant,47.1,4332,4332,4332,27,27,79,79,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+491,Cerebral malformation,16.11,184,184,184,0,0,3,3,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+496,"Leukodystrophy, childhood onset",32.2,4568,4568,4568,20,20,72,72,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+502,Hereditary systemic amyloidosis,1.30,12,12,12,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+503,Inherited MMR deficiency (Lynch syndrome),1.15,5,5,5,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+504,Inherited polyposis and early onset colorectal cancer - germline testing,4.2,19,19,19,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+506,Progressive cardiac conduction disease,2.17,22,22,22,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+507,Common craniosynostosis syndromes,1.18,7,7,7,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+508,Fanconi anaemia or Bloom syndrome,2.17,24,24,24,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+509,Structural eye disease,5.7,503,503,503,0,0,2,2,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+510,Sporadic aniridia,3.7,6,6,6,0,0,1,1,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+511,Albinism or congenital nystagmus,4.12,50,50,50,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+512,Congenital fibrosis of the extraocular muscles,2.7,8,8,8,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+513,Non-acute porphyrias,2.0,9,9,9,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+514,Intestinal failure or congenital diarrhoea,3.17,50,50,50,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+515,Iron metabolism disorders - NOT common HFE mutations,4.3,27,27,27,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+516,Thrombophilia with a likely monogenic cause,3.2,21,21,21,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+517,Combined factor V and VIII deficiency,1.12,2,2,2,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+518,Rare anaemia,4.7,104,104,104,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+519,Cytopenia - NOT Fanconi anaemia,5.7,141,141,141,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+521,Inherited renal cancer,1.30,18,18,18,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+522,Familial melanoma,2.15,10,10,10,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+523,Inherited predisposition to GIST,1.17,7,7,7,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+524,Inherited pancreatic cancer,3.4,13,13,13,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+525,Inherited predisposition to acute myeloid leukaemia (AML),3.10,16,16,16,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+526,Neuronal ceroid lipofuscinosis,3.4,14,14,14,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+527,Familial Chylomicronaemia Syndrome,3.6,10,10,10,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+528,Glycogen storage disease,2.8,29,29,29,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+529,Lysosomal storage disorder,3.10,56,56,56,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+531,Pyruvate dehydrogenase (PDH) deficiency,1.41,26,26,26,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+532,Mitochondrial liver disease,1.16,11,11,11,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+533,Mitochondrial DNA maintenance disorder,3.10,28,28,28,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+534,Mitochondrial disorder with complex I deficiency,4.2,51,51,51,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+535,Mitochondrial disorder with complex II deficiency,2.12,8,8,8,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+536,Mitochondrial disorder with complex III deficiency,2.8,15,15,15,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+537,Mitochondrial disorder with complex IV deficiency,5.4,41,41,41,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+538,Mitochondrial disorder with complex V deficiency,3.6,20,20,20,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+539,"Possible mitochondrial disorder, nuclear genes",5.17,386,386,386,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+540,"Adult onset dystonia, chorea or related movement disorder",5.0,207,207,207,11,11,1,1,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+541,Paroxysmal central nervous system disorders,4.6,86,86,86,5,5,1,1,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+542,Skeletal muscle channelopathy,3.9,17,17,17,2,2,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+543,Bardet Biedl syndrome,2.18,25,25,25,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+544,Cholestasis,4.17,84,84,84,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+545,Bleeding and platelet disorders,4.16,119,119,119,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+546,Severe insulin resistance and lipodystrophy syndromes,5.2,35,35,35,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+548,Tubulointerstitial kidney disease,3.34,29,29,29,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+549,Laterality disorders and isomerism,5.2,68,68,68,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+550,Respiratory ciliopathies including non-CF bronchiectasis,5.3,90,90,90,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+552,Familial tumoral calcinosis,1.12,4,4,4,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+553,Ectodermal dysplasia,5.4,88,88,88,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+554,Epidermolysis bullosa and congenital skin fragility,2.16,47,47,47,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+555,Ichthyosis and erythrokeratoderma,4.16,81,81,81,0,0,1,1,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+556,Palmoplantar keratodermas,4.16,74,74,74,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+557,Autosomal recessive primary hypertrophic osteoarthropathy,2.2,3,3,3,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+558,Multiple monogenic benign skin tumours,2.7,46,46,46,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+559,Pigmentary skin disorders,5.12,134,134,134,0,0,1,1,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+560,Cutaneous photosensitivity with a likely genetic cause,3.17,12,12,12,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+562,Epidermodysplasia verruciformis,1.8,7,7,7,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+563,Vascular skin disorders,2.7,37,37,37,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+564,Mosaic skin disorders - Deep sequencing,4.0,60,60,60,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+565,Rare genetic inflammatory skin disorders,4.25,75,75,75,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+566,Primary pigmented nodular adrenocortical disease,1.12,4,4,4,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+567,Adult onset hereditary spastic paraplegia,6.0,108,108,108,10,10,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+568,"Hereditary spastic paraplegia, childhood onset",9.7,172,172,172,10,10,1,1,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+579,"Leukodystrophy, adult onset",7.8,99,99,99,1,1,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+635,Inherited breast cancer and ovarian cancer,3.2,8,8,8,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+648,Endocrine neoplasia,3.8,15,15,15,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+649,Inherited phaeochromocytoma and paraganglioma excluding NF1,5.0,18,18,18,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+650,Hypogonadotropic hypogonadism (GMS),5.3,48,48,48,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+652,Dilated and arrhythmogenic cardiomyopathy,4.3,65,65,65,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+653,Polycystic liver disease,1.33,20,20,20,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+658,Corneal dystrophy,4.11,28,28,28,1,1,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+678,Unexplained young onset end-stage renal disease,13.34,547,547,547,0,0,6,6,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+700,Thoracic aortic aneurysm or dissection (GMS),5.7,71,71,71,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+724,Neurological ciliopathies,1.5,57,57,57,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+725,Renal ciliopathies,1.2,97,97,97,0,0,2,2,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+728,Rare multisystem ciliopathy Super panel,22.2,342,342,342,0,0,2,2,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+736,Neurological segmental overgrowth,3.0,13,13,13,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+749,Paediatric or syndromic cardiomyopathy,8.4,253,253,253,0,0,1,1,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+772,Familial hypercholesterolaemia (GMS),2.6,6,6,6,0,0,0,0,New download,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+841,Sudden unexplained death or survivors of a cardiac event,23.18,285,285,285,1,1,0,0,New download,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+842,Cardiac arrhythmias,14.31,101,101,101,0,0,0,0,New download,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+846,Hereditary neuropathy or pain disorder,8.30,370,370,370,13,13,2,2,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+847,"Dystonia, chorea or related movement disorder, childhood onset",8.13,986,986,986,5,5,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+943,Osteopetrosis,2.2,20,20,20,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+945,Thrombocythaemia,2.2,5,5,5,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1075,Autoinflammatory disorders,3.16,48,48,48,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1076,Malignant hyperthermia,1.6,3,3,3,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1109,Multi Locus Imprinting Disorder (MLID),2.4,9,9,9,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1141,Acute rhabdomyolysis,3.0,69,69,69,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1174,"Pulmonary Fibrosis, Familial",1.17,27,27,27,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1207,Acute intermittent porphyria,2.2,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1208,Agammaglobulinaemia with absent BTK expression,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1209,"Albright hereditary osteodystrophy, pseudohypoparathyroidism, pseudopseudohypoparathyroidism, acrodysostosis and osteoma cutis",2.0,4,4,4,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1210,Alstrom syndrome,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1211,Alveolar capillary dysplasia with misalignment of pulmonary veins,1.9,3,3,3,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1212,APC associated Polyposis,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1213,Ataxia telangiectasia - mutation testing,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1214,Autoimmune lymphoproliferative syndrome with defective apoptosis,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1215,Autoimmune Polyendocrine Syndrome,1.5,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1216,BAP1 associated tumour predisposition syndrome,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1217,Paediatric pseudo-obstruction syndrome,2.7,56,56,56,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1220,Unexplained death in infancy and sudden unexplained death in childhood,23.105,2421,2421,2421,8,8,21,21,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1221,Hereditary diffuse gastric cancer,2.6,2,2,2,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1222,Li Fraumeni Syndrome,1.7,2,2,2,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1223,Inherited prostate cancer,1.7,8,8,8,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1225,Hereditary isolated diabetes insipidus,2.3,4,4,4,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1308,Barth syndrome,1.5,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1309,Beckwith-Wiedemann syndrome,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1310,Blepharophimosis ptosis and epicanthus inversus,1.5,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1311,CADASIL,1.8,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1312,Calcium-sensing receptor phenotypes,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1313,Carney complex,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1314,Central congenital hypoventilation,1.8,2,2,2,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1316,Combined vitamin K-dependent clotting factor deficiency,1.5,2,2,2,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1317,Congenital adrenal hyperplasia,1.5,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1318,Cystic fibrosis - Diagnostic,1.5,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1319,Cystinosis,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1320,DICER1-related cancer predisposition,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1321,Duchenne or Becker muscular dystrophy,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1322,Elastin-related phenotypes,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1323,Fabry disease,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1324,Facioscapulohumeral muscular dystrophy - extended testing,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1325,Factor II deficiency,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1326,Factor IX deficiency,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1327,Factor V deficiency,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1328,Factor VII deficiency,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1329,Factor VIII deficiency,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1330,Factor X deficiency,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1331,Factor XI deficiency,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1332,Factor XIII deficiency,1.5,2,2,2,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1333,Familial dysalbuminaemic hyperthyroxinaemia,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1334,Familial tumours of the nervous system,3.2,8,8,8,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1335,Fumarate hydratase-related tumour syndromes,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1336,Gaucher disease,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1337,Generalised arterial calcification in infancy,1.5,2,2,2,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1338,Glucokinase-related fasting hyperglycaemia,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1340,Glycogen storage disease V,1.5,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1341,GM1 Gangliosidosis and Mucopolysaccharidosis Type IVB,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1343,Haemophagocytic syndrome with absent perforin expression,1.5,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1344,Haemophagocytic syndrome with absent XIAP expression,1.5,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1345,Hereditary angioedema types I and II,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1347,Incontinentia pigmenti,1.5,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1348,Inherited parathyroid cancer,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1349,Inherited susceptibility to acute lymphoblastoid leukaemia (ALL),1.5,2,2,2,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1350,"IPEX - Immunodysregulation Polyendocrinopathy and Enteropathy, X-Linked",1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1351,Krabbe disease - GALC deficiency,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1352,Krabbe disease - Saposin A deficiency,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1353,Lymphoproliferative syndrome with absent SAP expression,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1354,Lysosomal acid lipase deficiency,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1356,"Mitochondrial Complex V deficiency, TMEM70 type",1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1357,Mitochondrial neurogastrointestinal encephalopathy,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1358,Monitoring for G(M)CSF escape variants,1.5,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1359,Mucolipidosis II and III Alpha or Beta,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1360,Mucopolysaccharidosis type IH or S,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1361,Mucopolysaccharidosis type II,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1362,Mucopolysaccharidosis type IIIA,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1363,Mucopolysaccharidosis type IIIB,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1364,Mucopolysaccharidosis type IVA,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1365,Mucopolysaccharidosis type VI,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1366,Multiple endocrine neoplasia type 2,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1367,Multiple exostoses,1.5,2,2,2,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1368,NARP syndrome or maternally inherited Leigh syndrome,2.3,2,2,2,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1369,Neonatal diabetes - small panel,1.7,2,2,2,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1370,Neurofibromatosis type 1 (GMS),1.5,2,2,2,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1371,Neuronal ceroid lipofuscinosis type 2,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1372,Neutropaenia consistent with ELANE variants,1.6,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1373,Nevoid Basal Cell Carcinoma Syndrome or Gorlin syndrome,1.5,2,2,2,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1374,Niemann Pick disease type C,1.5,2,2,2,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1375,Niemann-Pick disease type A or B,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1376,Nijmegen breakage syndrome,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1377,Peutz Jeghers Syndrome,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1378,Phenylketonuria,1.4,1,1,1,0,0,0,0,New download,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1379,POLG-related disorder,1.4,1,1,1,0,0,0,0,New download,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1380,Primary hyperaldosteronism,1.5,1,1,1,0,0,0,0,New download,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1381,Pseudoxanthoma elasticum,1.5,2,2,2,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1382,PTEN Hamartoma Tumor Syndrome,1.7,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1383,Pulmonary alveolar microlithiasis,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1384,Retinoblastoma,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1385,Sandhoff disease,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1386,SCID with features of gamma chain deficiency,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1387,Segmental or atypical neurofibromatosis type 1 testing,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1388,Severe combined immunodeficiency with adenosine deaminase deficiency,1.6,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1389,Severe combined immunodeficiency with PNP deficiency,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1390,Short stature - SHOX deficiency,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1391,Sitosterolaemia,1.5,2,2,2,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1392,Smith-Lemli-Opitz syndrome,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1393,Spinal muscular atrophy - Diagnostic,1.5,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1394,Subcutaneous panniculitis T-cell lymphoma (SPTCL),1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1395,Syndromic and non syndromic craniosynostosis involving midline sutures,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1396,Tay-Sachs disease,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1397,"Sickle cell, thalassaemia and other haemoglobinopathies",2.11,5,5,5,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1398,Thanatophoric dysplasia,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1399,Thiamine metabolism dysfunction syndrome 2,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1400,Tuberous sclerosis,1.5,2,2,2,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1402,Variegate porphyria,1.5,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1403,Von Hippel Lindau syndrome,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1404,von Willebrand disease,1.5,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1405,Wilson disease,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1406,Wiskott-Aldrich syndrome,1.5,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1471,Monogenic short stature,2.8,172,172,172,0,0,5,5,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1504,Isovaleric acidaemia - Diagnostic,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1505,Glutaric acidaemia type 1 - Diagnostic,1.5,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1506,Medium-chain acyl-CoA dehydrogenase deficiency (MCADD) - Diagnostic,1.4,1,1,1,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1570,NICE approved PARP inhibitor treatment,1.3,2,2,2,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1636,Embryonal tumour of possible germline origin,1.2,26,26,26,0,0,1,1,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1637,Sarcoma of possible germline origin,1.2,13,13,13,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1638,Childhood interstitial lung disease,1.9,37,37,37,0,0,0,0,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+1669,Adult-onset neurological disorders,9.19,1004,1004,1004,56,56,10,10,Existing checkpoint,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE

@@ -1,0 +1,15 @@
+gene,group,hgnc_id,g2p id,disease name,disease MONDO,confidence,allelic requirement,molecular mechanism,molecular mechanism support,established_biallelic,established_monoallelic
+COL2A1,Discordant,HGNC:2200,G2P00037,COL2A1-related Kniest dysplasia,MONDO:0007987,definitive,monoallelic_autosomal,dominant negative,inferred,FALSE,TRUE
+COL2A1,Discordant,HGNC:2200,G2P00168,COL2A1-related achondrogenesis,MONDO:0008702,definitive,monoallelic_autosomal,dominant negative,inferred,FALSE,TRUE
+COL2A1,Discordant,HGNC:2200,G2P00798,"COL2A1-related Stickler syndrome, non-syndromic ocular",MONDO:0012287,definitive,monoallelic_autosomal,loss of function,inferred,FALSE,TRUE
+FBN1,Background,HGNC:3603,G2P01013,FBN1-related Marfan syndrome (monoallelic),MONDO:0007947,definitive,monoallelic_autosomal,loss of function,inferred,FALSE,TRUE
+COL2A1,Discordant,HGNC:2200,G2P01348,"COL2A1-related spondyloepimetaphyseal dysplasia, Strudwick type",MONDO:0008476,definitive,monoallelic_autosomal,dominant negative,inferred,FALSE,TRUE
+EIF4A3,Background,HGNC:18683,G2P01453,EIF4A3-related Richieri-Costa-Pereira syndrome,MONDO:0009998,definitive,biallelic_autosomal,undetermined,inferred,TRUE,FALSE
+COL2A1,Discordant,HGNC:2200,G2P01513,COL2A1-related spondyloepiphyseal dysplasia congenita,MONDO:0008471,definitive,monoallelic_autosomal,undetermined,inferred,FALSE,TRUE
+FBN1,Background,HGNC:3603,G2P01563,FBN1-related Weill-Marchesani syndrome,MONDO:0012013,strong,monoallelic_autosomal,undetermined,inferred,FALSE,TRUE
+CIT,Discordant,HGNC:1985,G2P01871,CIT-related primary microcephaly,MONDO:0014908,strong,biallelic_autosomal,undetermined,inferred,TRUE,FALSE
+TET3,Background,HGNC:28313,G2P02928,TET3-related DNA demethylation disorder,MONDO:0032922,strong,biallelic_autosomal,loss of function,inferred,TRUE,FALSE
+TET3,Background,HGNC:28313,G2P02929,TET3-related DNA demethylation disorder,MONDO:0032922,strong,monoallelic_autosomal,loss of function,inferred,FALSE,TRUE
+FBN1,Background,HGNC:3603,G2P03125,FBN1-related Marfan syndrome (biallelic),MONDO:0007947,definitive,biallelic_autosomal,loss of function,inferred,TRUE,FALSE
+COL2A1,Discordant,HGNC:2200,G2P03087,COL2A1-related spondyloepiphyseal dysplasia congenita,MONDO:0008471,definitive,biallelic_autosomal,undetermined,inferred,TRUE,FALSE
+WNK1,Discordant,HGNC:14540,G2P02696,"WNK1-related neuropathy, hereditary sensory and autonomic",MONDO:0024309,definitive,biallelic_autosomal,loss of function,inferred,TRUE,FALSE

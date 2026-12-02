@@ -1,0 +1,10 @@
+field,expected_positive,actual_positive,positive_counts_exact,discordant_denominator_exact,background_denominator_exact
+G2P_established,162,162,TRUE,TRUE,TRUE
+HI3,105,105,TRUE,TRUE,TRUE
+G2P_broader,181,181,TRUE,TRUE,TRUE
+HI2plus,105,105,TRUE,TRUE,TRUE
+G2P_monoallelic,159,159,TRUE,TRUE,TRUE
+G2P_biallelic,6,6,TRUE,TRUE,TRUE
+G2P_monoallelic_LoF,123,123,TRUE,TRUE,TRUE
+G2P_monoallelic_GOF_DN,21,21,TRUE,TRUE,TRUE
+PanelApp_green,203,203,TRUE,TRUE,TRUE

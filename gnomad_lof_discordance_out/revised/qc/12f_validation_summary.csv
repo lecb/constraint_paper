@@ -1,0 +1,2 @@
+n_reconciled_supplementary_tables,n_panels_reconciled,n_source_data_files,n_figure_files,n_frozen_genes,n_frozen_pairs,original_inputs_unchanged,new_hypothesis_tests_performed,new_regression_models_fitted,new_resource_retrieval,clinical_enrichment_figure_complete
+7,4,4,2,360,51,TRUE,FALSE,FALSE,FALSE,TRUE

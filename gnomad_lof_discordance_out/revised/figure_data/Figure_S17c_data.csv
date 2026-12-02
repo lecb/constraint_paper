@@ -1,0 +1,22 @@
+field,priority,population,n_discordant,n_background,difference_pp,nominal_p,endpoint_label
+G2P_established,Primary,Full population,32,328,2.0579268292682915,0.8539245855382448,Established G2P
+HI3,Primary,Full population,32,328,-4.573170731707315,0.6864916656615613,ClinGen HI = 3
+G2P_monoallelic,Secondary,Full population,32,328,-3.88719512195122,0.7129275997866141,Monoallelic disease
+G2P_biallelic,Secondary,Full population,32,328,8.460365853658537,0.010657791175121308,Biallelic disease
+G2P_monoallelic_LoF,Secondary,Full population,32,328,-10.060975609756095,0.3294918268531054,Monoallelic LoF
+G2P_monoallelic_GOF_DN,Secondary,Full population,32,328,7.3170731707317085,0.10438532327307021,Monoallelic GOF/DN
+PanelApp_green,Secondary,Full population,32,328,6.707317073170726,0.5761385363773168,PanelApp green
+G2P_established,Primary,Design A,31,31,-3.2258064516129057,1,Established G2P
+HI3,Primary,Design A,31,31,3.225806451612903,1,ClinGen HI = 3
+G2P_monoallelic,Secondary,Design A,31,31,-6.451612903225806,0.7539062500000002,Monoallelic disease
+G2P_biallelic,Secondary,Design A,31,31,6.451612903225806,0.5,Biallelic disease
+G2P_monoallelic_LoF,Secondary,Design A,31,31,-12.903225806451612,0.4239501953125002,Monoallelic LoF
+G2P_monoallelic_GOF_DN,Secondary,Design A,31,31,6.451612903225806,0.6250000000000001,Monoallelic GOF/DN
+PanelApp_green,Secondary,Design A,31,31,0,1,PanelApp green
+G2P_established,Primary,Design B,20,20,10.000000000000004,0.7539062500000002,Established G2P
+HI3,Primary,Design B,20,20,-4.999999999999999,1,ClinGen HI = 3
+G2P_monoallelic,Secondary,Design B,20,20,5.000000000000004,1,Monoallelic disease
+G2P_biallelic,Secondary,Design B,20,20,10,0.5,Biallelic disease
+G2P_monoallelic_LoF,Secondary,Design B,20,20,-4.999999999999999,1,Monoallelic LoF
+G2P_monoallelic_GOF_DN,Secondary,Design B,20,20,5,1,Monoallelic GOF/DN
+PanelApp_green,Secondary,Design B,20,20,15.000000000000002,0.5488281250000002,PanelApp green

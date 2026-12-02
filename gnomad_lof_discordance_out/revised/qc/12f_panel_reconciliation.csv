@@ -1,0 +1,5 @@
+panel,expected_rows,actual_rows,reconciled
+S17a,14,14,TRUE
+S17b,7,7,TRUE
+S17c,21,21,TRUE
+S17d,8,8,TRUE

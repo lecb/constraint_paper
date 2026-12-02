@@ -1,0 +1,10 @@
+group,G2P_established,HI3,PanelApp_green,n_genes
+Background,FALSE,FALSE,FALSE,145
+Background,FALSE,FALSE,TRUE,33
+Background,FALSE,TRUE,TRUE,3
+Background,TRUE,FALSE,TRUE,53
+Background,TRUE,TRUE,TRUE,94
+Discordant,FALSE,FALSE,FALSE,12
+Discordant,FALSE,FALSE,TRUE,5
+Discordant,TRUE,FALSE,TRUE,7
+Discordant,TRUE,TRUE,TRUE,8

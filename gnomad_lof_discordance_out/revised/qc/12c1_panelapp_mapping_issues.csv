@@ -1,0 +1,7 @@
+source_hgnc_id,source_symbol,source_hgnc_symbol,source_ensembl,approved_symbol,status,locus_group,locus_type,ensembl_id,entrez_id,previous_symbols,alias_symbols,mapping_status,symbol_status,ensembl_status
+HGNC:10604,SCO2,SCO2,ENSG00000130489; ENSG00000284194,SCO2,Approved,protein-coding gene,gene with protein product,ENSG00000284194,9997,MYP6,SCO1L,Unique HGNC ID match,Approved symbol,Concordant with additional IDs
+HGNC:25033,LRTOMT,LRTOMT,ENSG00000184154; ENSG00000284922,LRTOMT,Approved,other,readthrough,ENSG00000284922,220074,LRRC51|DFNB63,COMT2|CFAP111|LRTOMT1|LRTOMT2,Unique HGNC ID match,Approved symbol,Concordant with additional IDs
+HGNC:11582,TBCE,TBCE,ENSG00000116957; ENSG00000284770,TBCE,Approved,protein-coding gene,gene with protein product,ENSG00000284770,6905,KCS|HRD,KCS1|pac2,Unique HGNC ID match,Approved symbol,Concordant with additional IDs
+HGNC:10031,RMRP,RMRP,ENSG00000269900,RMRP,Approved,non-coding RNA,"RNA, misc",ENSG00000277027,6023,CHH,RMRPR|RRP2|NME1,Unique HGNC ID match,Approved symbol,Ensembl ID disagreement
+HGNC:53647,AL117258.1,LMLN2,ENSG00000283654,CIROP,Approved,protein-coding gene,gene with protein product,ENSG00000283654,100128908,LMLN2,NA,Unique HGNC ID match,Unexplained symbol disagreement,Exact Ensembl concordance
+HGNC:25244,CCDC39,CCDC39,ENSG00000145075; ENSG00000284862,CCDC39,Approved,protein-coding gene,gene with protein product,ENSG00000284862,339829,NA,DKFZp434A128|CILD14|FAP59|CFAP59,Unique HGNC ID match,Approved symbol,Concordant with additional IDs

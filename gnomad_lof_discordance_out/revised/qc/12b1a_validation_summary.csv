@@ -1,0 +1,2 @@
+n_verification_resources,n_original_clingen,n_repeated_clingen_GRCh38,n_clingen_GRCh37,n_hgnc_records,original_clingen_unchanged,original_cache_unchanged,resource_checksums_verified,gene_matching_performed,enrichment_tests_performed,resource_verification_complete
+3,1541,1541,1541,45585,TRUE,TRUE,TRUE,FALSE,FALSE,TRUE

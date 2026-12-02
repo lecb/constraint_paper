@@ -1,0 +1,24 @@
+resource,field,n_present,n_records
+Signed-off catalogue,disease_group,1330,1330
+Signed-off catalogue,disease_sub_group,1330,1330
+Signed-off catalogue,hash_id,399,1330
+Signed-off catalogue,id,1330,1330
+Signed-off catalogue,name,1330,1330
+Signed-off catalogue,relevant_disorders,1189,1330
+Signed-off catalogue,signed_off,1330,1330
+Signed-off catalogue,stats,1330,1330
+Signed-off catalogue,status,1330,1330
+Signed-off catalogue,types,1330,1330
+Signed-off catalogue,version,1330,1330
+Signed-off catalogue,version_created,1330,1330
+Panel metadata,disease_group,433,433
+Panel metadata,disease_sub_group,433,433
+Panel metadata,hash_id,186,433
+Panel metadata,id,433,433
+Panel metadata,name,433,433
+Panel metadata,relevant_disorders,339,433
+Panel metadata,stats,433,433
+Panel metadata,status,433,433
+Panel metadata,types,432,433
+Panel metadata,version,433,433
+Panel metadata,version_created,433,433

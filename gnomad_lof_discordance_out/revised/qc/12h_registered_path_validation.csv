@@ -1,0 +1,13 @@
+identifier,script,output_file,script_exists,output_exists,output_size_bytes
+Figure S17,scripts/core/12f_make_clinical_enrichment_figure.R,gnomad_lof_discordance_out/revised/figures/Figure_S17_clinical_enrichment.pdf,TRUE,TRUE,7851
+Figure S17a,scripts/core/12f_make_clinical_enrichment_figure.R,gnomad_lof_discordance_out/revised/figure_data/Figure_S17a_data.csv,TRUE,TRUE,1354
+Figure S17b,scripts/core/12f_make_clinical_enrichment_figure.R,gnomad_lof_discordance_out/revised/figure_data/Figure_S17b_data.csv,TRUE,TRUE,2257
+Figure S17c,scripts/core/12f_make_clinical_enrichment_figure.R,gnomad_lof_discordance_out/revised/figure_data/Figure_S17c_data.csv,TRUE,TRUE,1939
+Figure S17d,scripts/core/12f_make_clinical_enrichment_figure.R,gnomad_lof_discordance_out/revised/figure_data/Figure_S17d_data.csv,TRUE,TRUE,806
+Table S49,scripts/core/12c2_construct_clinical_evidence_dataset.R,gnomad_lof_discordance_out/revised/tables/Table_S49_primary_gene_clinical_evidence.csv,TRUE,TRUE,100989
+Table S50,scripts/core/12d_disease_dosage_enrichment.R,gnomad_lof_discordance_out/revised/tables/Table_S50_clinical_evidence_enrichment.csv,TRUE,TRUE,2381
+Table S51,scripts/core/12d_disease_dosage_enrichment.R,gnomad_lof_discordance_out/revised/tables/Table_S51_conditional_curation_comparisons.csv,TRUE,TRUE,1775
+Table S52,scripts/core/12d_disease_dosage_enrichment.R,gnomad_lof_discordance_out/revised/tables/Table_S52_clinical_annotation_coverage.csv,TRUE,TRUE,943
+Table S53,scripts/core/12d_disease_dosage_enrichment.R,gnomad_lof_discordance_out/revised/tables/Table_S53_clingen_score_categories.csv,TRUE,TRUE,397
+Table S54,scripts/core/12d_disease_dosage_enrichment.R,gnomad_lof_discordance_out/revised/tables/Table_S54_clinical_evidence_overlap.csv,TRUE,TRUE,320
+Table S55,scripts/core/12e_matched_clinical_enrichment.R,gnomad_lof_discordance_out/revised/tables/Table_S55_matched_clinical_enrichment.csv,TRUE,TRUE,3451

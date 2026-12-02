@@ -1,0 +1,7 @@
+mapping_status,symbol_status,n,population
+Unique Ensembl ID match,Approved symbol,358,Primary 360
+Unique Ensembl ID match,Previous symbol,2,Primary 360
+No Ensembl ID match,HGNC mapping unavailable,5,Genome-wide
+Unique Ensembl ID match,Approved symbol,17572,Genome-wide
+Unique Ensembl ID match,Previous symbol,298,Genome-wide
+Unique Ensembl ID match,Unexplained symbol disagreement,2,Genome-wide

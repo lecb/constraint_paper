@@ -1,0 +1,15 @@
+field,priority,group,n_positive,n_genes,proportion,endpoint_label,percent,count_label
+G2P_established,Primary,Discordant,15,32,0.46875,Established G2P,46.875,15/32
+HI3,Primary,Discordant,8,32,0.25,ClinGen HI = 3,25,8/32
+G2P_monoallelic,Secondary,Discordant,13,32,0.40625,Monoallelic disease,40.625,13/32
+G2P_biallelic,Secondary,Discordant,3,32,0.09375,Biallelic disease,9.375,3/32
+G2P_monoallelic_LoF,Secondary,Discordant,8,32,0.25,Monoallelic LoF,25,8/32
+G2P_monoallelic_GOF_DN,Secondary,Discordant,4,32,0.125,Monoallelic GOF/DN,12.5,4/32
+PanelApp_green,Secondary,Discordant,20,32,0.625,PanelApp green,62.5,20/32
+G2P_established,Primary,Background,147,328,0.4481707317073171,Established G2P,44.81707317073171,147/328
+HI3,Primary,Background,97,328,0.29573170731707316,ClinGen HI = 3,29.573170731707314,97/328
+G2P_monoallelic,Secondary,Background,146,328,0.4451219512195122,Monoallelic disease,44.51219512195122,146/328
+G2P_biallelic,Secondary,Background,3,328,0.009146341463414634,Biallelic disease,0.9146341463414633,3/328
+G2P_monoallelic_LoF,Secondary,Background,115,328,0.35060975609756095,Monoallelic LoF,35.0609756097561,115/328
+G2P_monoallelic_GOF_DN,Secondary,Background,17,328,0.051829268292682924,Monoallelic GOF/DN,5.182926829268292,17/328
+PanelApp_green,Secondary,Background,183,328,0.5579268292682927,PanelApp green,55.79268292682927,183/328

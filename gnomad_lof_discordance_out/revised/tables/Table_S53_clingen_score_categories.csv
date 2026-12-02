@@ -1,0 +1,17 @@
+group,category,n,annotation
+Background,0,9,HI
+Background,1,19,HI
+Background,3,97,HI
+Background,30,1,HI
+Background,Unannotated,201,HI
+Background,Unevaluated,1,HI
+Discordant,1,3,HI
+Discordant,3,8,HI
+Discordant,Unannotated,21,HI
+Background,0,124,TS
+Background,1,1,TS
+Background,Unannotated,201,TS
+Background,Unevaluated,2,TS
+Discordant,0,10,TS
+Discordant,Unannotated,21,TS
+Discordant,Unresolved,1,TS

@@ -1,0 +1,2 @@
+n_signedoff_records,n_signedoff_pages,n_panel_metadata_records,n_panel_metadata_pages,n_frozen_json_files,signedoff_count_reconciled,panel_metadata_count_reconciled,pilot_version_verified,raw_checksums_verified,original_inputs_unchanged,gene_matching_performed,enrichment_tests_performed,panelapp_preflight_complete
+1330,14,433,5,20,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,TRUE

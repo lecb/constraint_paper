@@ -1,0 +1,5 @@
+panel,path,exists,size_bytes
+S17a,gnomad_lof_discordance_out/revised/figure_data/Figure_S17a_data.csv,TRUE,1354
+S17b,gnomad_lof_discordance_out/revised/figure_data/Figure_S17b_data.csv,TRUE,2257
+S17c,gnomad_lof_discordance_out/revised/figure_data/Figure_S17c_data.csv,TRUE,1939
+S17d,gnomad_lof_discordance_out/revised/figure_data/Figure_S17d_data.csv,TRUE,806

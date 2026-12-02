@@ -1,0 +1,7 @@
+resource,field,n_records,n_missing,n_distinct
+ClinGen_dosage,Gene Symbol,1541,0,1541
+ClinGen_dosage,Gene ID,1541,0,1541
+G2P_all,gene symbol,3860,0,3174
+G2P_all,gene mim,3860,3,3171
+G2P_all,hgnc id,3860,0,3174
+G2P_all,previous gene symbols,3860,298,2912

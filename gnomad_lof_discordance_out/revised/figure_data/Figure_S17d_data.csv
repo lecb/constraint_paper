@@ -1,0 +1,9 @@
+group,field,n_genes,n_positive,proportion_positive,coverage_label,percent,count_label
+Background,clingen_record_available,328,127,0.3871951219512195,ClinGen record,38.71951219512195,127/328
+Discordant,clingen_record_available,32,11,0.34375,ClinGen record,34.375,11/32
+Background,HI_evaluated,328,126,0.38414634146341464,Evaluated HI classification,38.41463414634146,126/328
+Discordant,HI_evaluated,32,11,0.34375,Evaluated HI classification,34.375,11/32
+Background,G2P_record_available,328,174,0.5304878048780488,G2P record,53.04878048780488,174/328
+Discordant,G2P_record_available,32,19,0.59375,G2P record,59.375,19/32
+Background,PanelApp_record_available,328,207,0.6310975609756098,PanelApp record,63.109756097560975,207/328
+Discordant,PanelApp_record_available,32,23,0.71875,PanelApp record,71.875,23/32

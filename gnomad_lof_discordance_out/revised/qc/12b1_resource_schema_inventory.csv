@@ -1,0 +1,48 @@
+resource,field,n_records,n_missing,n_distinct
+ClinGen_dosage,Gene Symbol,1541,0,1541
+ClinGen_dosage,Gene ID,1541,0,1541
+ClinGen_dosage,cytoBand,1541,0,612
+ClinGen_dosage,Genomic Location,1541,0,1541
+ClinGen_dosage,Haploinsufficiency Score,1541,0,7
+ClinGen_dosage,Haploinsufficiency Description,1541,0,7
+ClinGen_dosage,Haploinsufficiency PMID1,1541,804,673
+ClinGen_dosage,Haploinsufficiency PMID2,1541,873,609
+ClinGen_dosage,Haploinsufficiency PMID3,1541,982,514
+ClinGen_dosage,Haploinsufficiency PMID4,1541,1251,267
+ClinGen_dosage,Haploinsufficiency PMID5,1541,1349,181
+ClinGen_dosage,Haploinsufficiency PMID6,1541,1424,116
+ClinGen_dosage,Triplosensitivity Score,1541,0,7
+ClinGen_dosage,Triplosensitivity Description,1541,1,6
+ClinGen_dosage,Triplosensitivity PMID1,1541,1502,39
+ClinGen_dosage,Triplosensitivity PMID2,1541,1523,18
+ClinGen_dosage,Triplosensitivity PMID3,1541,1533,8
+ClinGen_dosage,Triplosensitivity PMID4,1541,1536,5
+ClinGen_dosage,Triplosensitivity PMID5,1541,1539,2
+ClinGen_dosage,Triplosensitivity PMID6,1541,1540,1
+ClinGen_dosage,Date Last Evaluated,1541,0,539
+ClinGen_dosage,Haploinsufficiency Disease ID,1541,334,1028
+ClinGen_dosage,Triplosensitivity Disease ID,1541,1525,14
+G2P_all,g2p id,3860,0,3860
+G2P_all,gene symbol,3860,0,3174
+G2P_all,gene mim,3860,3,3171
+G2P_all,hgnc id,3860,0,3174
+G2P_all,previous gene symbols,3860,298,2912
+G2P_all,disease name,3860,0,3807
+G2P_all,disease mim,3860,820,2951
+G2P_all,disease MONDO,3860,424,2997
+G2P_all,allelic requirement,3860,0,7
+G2P_all,cross cutting modifier,3860,3365,12
+G2P_all,confidence,3860,0,6
+G2P_all,variant consequence,3860,19,17
+G2P_all,variant types,3860,2639,217
+G2P_all,molecular mechanism,3860,0,5
+G2P_all,molecular mechanism support,3860,0,2
+G2P_all,molecular mechanism categorisation,3860,3791,22
+G2P_all,molecular mechanism evidence,3860,3582,273
+G2P_all,phenotypes,3860,1303,2338
+G2P_all,publications,3860,96,3538
+G2P_all,additional mined publications,3860,611,3221
+G2P_all,panel,3860,0,39
+G2P_all,comments,3860,3604,155
+G2P_all,date of last review,3860,0,2739
+G2P_all,review,3860,3852,1
