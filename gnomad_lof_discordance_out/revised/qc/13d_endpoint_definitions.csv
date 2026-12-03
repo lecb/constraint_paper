@@ -1,0 +1,5 @@
+definition,field,priority
+P/LP with >=2 review stars,eligible_ge2,Primary
+P/LP with >=1 review star,eligible_ge1,Sensitivity
+P/LP with any recognised review status,eligible_any_stars,Sensitivity
+P/LP with >=2 stars and Entrez corroboration,eligible_ge2_gene_corroborated,Sensitivity

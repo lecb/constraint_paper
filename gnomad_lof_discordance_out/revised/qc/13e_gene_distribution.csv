@@ -1,0 +1,17 @@
+field,priority,group,n_genes,n_evaluable,n_undefined,n_genes_with_overlap,median_denominator,maximum_denominator,median_gene_proportion,mean_gene_proportion,direction
+eligible_any_stars,Sensitivity,Background,328,309,19,88,8,174,0,0.0674892135275548,Population-to-ClinVar
+eligible_any_stars,Sensitivity,Discordant,32,32,0,20,29,71,0.03542319749216301,0.08558803867776199,Population-to-ClinVar
+eligible_ge1,Sensitivity,Background,328,309,19,85,8,174,0,0.06454656815342971,Population-to-ClinVar
+eligible_ge1,Sensitivity,Discordant,32,32,0,19,29,71,0.03542319749216301,0.08165746465475839,Population-to-ClinVar
+eligible_ge2,Primary,Background,328,309,19,51,8,174,0,0.03362493054170631,Population-to-ClinVar
+eligible_ge2,Primary,Discordant,32,32,0,11,29,71,0,0.02883657063929242,Population-to-ClinVar
+eligible_ge2_gene_corroborated,Sensitivity,Background,328,309,19,51,8,174,0,0.03362493054170631,Population-to-ClinVar
+eligible_ge2_gene_corroborated,Sensitivity,Discordant,32,32,0,11,29,71,0,0.02883657063929242,Population-to-ClinVar
+eligible_any_stars,Sensitivity,Background,328,169,159,88,25,800,0.011111111111111112,0.03650657396110275,ClinVar-to-population
+eligible_any_stars,Sensitivity,Discordant,32,21,11,20,33,482,0.09090909090909091,0.17037101722107847,ClinVar-to-population
+eligible_ge1,Sensitivity,Background,328,164,164,85,23,749,0.011237373737373737,0.038114096171108267,ClinVar-to-population
+eligible_ge1,Sensitivity,Discordant,32,20,12,19,31,475,0.08712121212121213,0.12938411476758122,ClinVar-to-population
+eligible_ge2,Primary,Background,328,121,207,51,7,291,0,0.09830780175493065,ClinVar-to-population
+eligible_ge2,Primary,Discordant,32,14,18,11,7,205,0.2159090909090909,0.2771368573493996,ClinVar-to-population
+eligible_ge2_gene_corroborated,Sensitivity,Background,328,121,207,51,7,291,0,0.09830780175493065,ClinVar-to-population
+eligible_ge2_gene_corroborated,Sensitivity,Discordant,32,14,18,11,7,205,0.2159090909090909,0.2771368573493996,ClinVar-to-population

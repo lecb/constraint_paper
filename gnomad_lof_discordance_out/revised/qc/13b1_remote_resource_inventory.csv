@@ -1,0 +1,3 @@
+resource,url,effective_url,http_status,content_length,last_modified,etag,accept_ranges
+ClinVar VCF,https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/clinvar_20261129.vcf.gz,https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/clinvar_20261129.vcf.gz,200,201641562,"Mon, 30 Nov 2026 14:41:58 GMT",NA,bytes
+Tabix index,https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/clinvar_20261129.vcf.gz.tbi,https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/clinvar_20261129.vcf.gz.tbi,200,612010,"Mon, 30 Nov 2026 14:42:04 GMT",NA,bytes

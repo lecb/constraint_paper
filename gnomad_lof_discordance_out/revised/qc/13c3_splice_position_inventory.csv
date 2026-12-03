@@ -1,0 +1,5 @@
+group,reconstructed_consequence,n_all_positions,n_translated_positions,n_other_positions
+Background,splice_acceptor_variant,12016,11534,482
+Background,splice_donor_variant,12016,11534,482
+Discordant,splice_acceptor_variant,2148,2108,40
+Discordant,splice_donor_variant,2148,2108,40

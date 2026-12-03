@@ -1,0 +1,3 @@
+direction,n_omissions,full_pooled_difference_pp,minimum_pooled_difference_pp,maximum_pooled_difference_pp,n_pooled_direction_reversals,most_influential_pooled_gene,full_gene_mean_difference_pp,minimum_gene_mean_difference_pp,maximum_gene_mean_difference_pp,n_gene_mean_direction_reversals,most_influential_gene_mean_gene
+ClinVar-to-population,135,0.9099319491357047,-0.033328419527890035,6.370874042022241,1,TSC2,17.882905559446893,12.322419846749963,20.01472753905766,0,CIT
+Population-to-ClinVar,341,-0.8340102804950477,-1.5438806471594908,-0.4107668220842006,0,COL2A1,-0.4788359902413889,-1.3783706258962773,-0.273302959031985,0,COL2A1

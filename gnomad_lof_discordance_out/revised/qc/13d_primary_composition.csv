@@ -1,0 +1,19 @@
+group,consequence_class,classification_category,n_eligible,n_primary_gnomAD_overlap
+Background,Splice acceptor,Likely pathogenic,38,1
+Background,Splice acceptor,Pathogenic,103,1
+Background,Splice acceptor,Pathogenic/Likely pathogenic,106,1
+Background,Splice donor,Likely pathogenic,41,4
+Background,Splice donor,Pathogenic,170,2
+Background,Splice donor,Pathogenic/Likely pathogenic,152,3
+Background,Stop-gained,Likely pathogenic,42,5
+Background,Stop-gained,Pathogenic,1074,68
+Background,Stop-gained,Pathogenic/Likely pathogenic,431,35
+Discordant,Splice acceptor,Likely pathogenic,11,1
+Discordant,Splice acceptor,Pathogenic,39,0
+Discordant,Splice acceptor,Pathogenic/Likely pathogenic,28,0
+Discordant,Splice donor,Likely pathogenic,7,1
+Discordant,Splice donor,Pathogenic,52,2
+Discordant,Splice donor,Pathogenic/Likely pathogenic,36,1
+Discordant,Stop-gained,Likely pathogenic,6,2
+Discordant,Stop-gained,Pathogenic,207,14
+Discordant,Stop-gained,Pathogenic/Likely pathogenic,62,8

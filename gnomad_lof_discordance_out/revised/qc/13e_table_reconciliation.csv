@@ -1,0 +1,4 @@
+table,path,n_rows,parse_problems,reconciled
+S56,gnomad_lof_discordance_out/revised/tables/Table_S56_primary_ClinVar_PLP_alleles.csv,2605,0,TRUE
+S57,gnomad_lof_discordance_out/revised/tables/Table_S57_gene_level_ClinVar_denominators.csv,1440,0,TRUE
+S58,gnomad_lof_discordance_out/revised/tables/Table_S58_pooled_ClinVar_overlap.csv,8,0,TRUE

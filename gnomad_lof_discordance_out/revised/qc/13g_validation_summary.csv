@@ -1,0 +1,2 @@
+n_figure_panels,n_figure_files,n_panel_source_files,n_reconciled_panel_sources,n_supplementary_tables,n_reconciled_supplementary_tables,original_inputs_unchanged,new_hypothesis_tests,new_regression_models,new_resource_retrieval,clinvar_figure_generation_complete
+4,2,6,6,7,7,TRUE,FALSE,FALSE,FALSE,TRUE

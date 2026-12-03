@@ -1,0 +1,2 @@
+filename,release_date,directory,vcf_url,index_url,index_listed
+clinvar_20261129.vcf.gz,2026-11-29,https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/,https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/clinvar_20261129.vcf.gz,https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/clinvar_20261129.vcf.gz.tbi,TRUE

@@ -1,0 +1,13 @@
+group,consequence,MC_positive,reconstructed_positive,n_variants
+Background,splice_acceptor_variant,FALSE,FALSE,214435
+Background,splice_acceptor_variant,TRUE,FALSE,93
+Background,splice_acceptor_variant,TRUE,TRUE,2176
+Background,splice_donor_variant,FALSE,FALSE,214301
+Background,splice_donor_variant,TRUE,FALSE,65
+Background,splice_donor_variant,TRUE,TRUE,2338
+Discordant,splice_acceptor_variant,FALSE,FALSE,52614
+Discordant,splice_acceptor_variant,TRUE,FALSE,22
+Discordant,splice_acceptor_variant,TRUE,TRUE,439
+Discordant,splice_donor_variant,FALSE,FALSE,52552
+Discordant,splice_donor_variant,TRUE,FALSE,17
+Discordant,splice_donor_variant,TRUE,TRUE,506

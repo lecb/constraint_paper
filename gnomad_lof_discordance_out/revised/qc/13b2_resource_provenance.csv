@@ -1,0 +1,4 @@
+resource,source_url,effective_url,path,expected_bytes,actual_bytes,md5,retrieval_origin,validated_utc
+Published MD5,https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/clinvar_20261129.vcf.gz.md5,NA,gnomad_lof_discordance_out/revised/raw/clinvar/clinvar_20261129.vcf.gz.md5,NA,132,c834a2f1ac4e40a23f2d496a383744cf,Existing local file,2026-12-02 23:09:26 UTC
+VCF,https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/clinvar_20261129.vcf.gz,NA,gnomad_lof_discordance_out/revised/raw/clinvar/clinvar_20261129.vcf.gz,201641562,201641562,43a6e9215b8ec903904da0649c22439a,Existing local file,2026-12-02 23:09:26 UTC
+Index,https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/clinvar_20261129.vcf.gz.tbi,NA,gnomad_lof_discordance_out/revised/raw/clinvar/clinvar_20261129.vcf.gz.tbi,612010,612010,1926f0eda83a8eb6d4cda2af89c75333,Existing local file,2026-12-02 23:09:26 UTC

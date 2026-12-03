@@ -1,0 +1,5 @@
+analysis,identical_results
+Gene-level comparisons,TRUE
+Bootstrap summaries,TRUE
+Bootstrap draws,TRUE
+Matched comparisons,TRUE

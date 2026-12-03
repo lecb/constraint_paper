@@ -1,0 +1,5 @@
+table,path,n_rows,parse_problems,reconciled
+S59,gnomad_lof_discordance_out/revised/tables/Table_S59_gene_level_ClinVar_comparisons.csv,8,0,TRUE
+S60,gnomad_lof_discordance_out/revised/tables/Table_S60_gene_cluster_bootstrap_ClinVar.csv,8,0,TRUE
+S61,gnomad_lof_discordance_out/revised/tables/Table_S61_ClinVar_leave_one_gene_out.csv,476,0,TRUE
+S62,gnomad_lof_discordance_out/revised/tables/Table_S62_matched_ClinVar_comparisons.csv,16,0,TRUE

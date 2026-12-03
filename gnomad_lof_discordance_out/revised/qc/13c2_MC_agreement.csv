@@ -1,0 +1,7 @@
+group,ClinVar_MC_stop_gained,reconstructed_stop_gained,n_variants
+Background,FALSE,FALSE,209721
+Background,TRUE,FALSE,55
+Background,TRUE,TRUE,6928
+Discordant,FALSE,FALSE,51810
+Discordant,TRUE,FALSE,34
+Discordant,TRUE,TRUE,1231

@@ -1,0 +1,1 @@
+requested_gene,requested_transcript,group,variant_id,chrom,pos,ref,alt,Consequence,LoF,AC,AN,AF,ClinVar_same_transcript_span,ClinVar_any_allele_record

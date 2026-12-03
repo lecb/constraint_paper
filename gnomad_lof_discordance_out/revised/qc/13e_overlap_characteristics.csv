@@ -1,0 +1,3 @@
+group,n_alleles,n_genes,median_AF,minimum_AF,maximum_AF,n_singletons,n_observed_homozygotes,n_LOFTEE_flagged,n_segdup,n_lcr
+Background,120,51,6.84356e-7,6.84045e-7,2.7362e-5,101,0,0,2,1
+Discordant,29,11,6.84466e-7,6.84046e-7,2.47565e-5,24,0,0,0,0

@@ -1,0 +1,3 @@
+group,n_primary_pLoF,n_any_ClinVar_record,n_same_transcript_span,n_without_ClinVar_record
+Background,3342,438,438,2904
+Discordant,1052,156,156,896

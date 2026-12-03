@@ -1,0 +1,5 @@
+group,strand,n_genes,n_junctions,n_translated_junctions,n_other_junctions
+Background,+,162,2877,2777,100
+Background,-,166,3131,2990,141
+Discordant,+,20,613,602,11
+Discordant,-,12,461,452,9

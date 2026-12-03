@@ -1,0 +1,7 @@
+panel,path,n_rows,parse_problems,reconciled
+A_pooled_overlap,gnomad_lof_discordance_out/revised/figure_data/Figure_S18_A_pooled_overlap.csv,4,0,TRUE
+B_gene_proportions,gnomad_lof_discordance_out/revised/figure_data/Figure_S18_B_gene_proportions.csv,476,0,TRUE
+B_annotations,gnomad_lof_discordance_out/revised/figure_data/Figure_S18_B_annotations.csv,2,0,TRUE
+B_sample_sizes,gnomad_lof_discordance_out/revised/figure_data/Figure_S18_B_sample_sizes.csv,4,0,TRUE
+C_review_sensitivity,gnomad_lof_discordance_out/revised/figure_data/Figure_S18_C_review_sensitivity.csv,12,0,TRUE
+D_gene_influence,gnomad_lof_discordance_out/revised/figure_data/Figure_S18_D_gene_influence.csv,4,0,TRUE

@@ -1,0 +1,409 @@
+design,pair_id,discordant_gene,discordant_partner,discordant_numerator,discordant_denominator,discordant_proportion,background_gene,background_partner,background_numerator,background_denominator,background_proportion,field,definition,priority,direction,pair_evaluable,difference_pp
+A,A_01,ACIN1,DNMT1,0,14,0,DNMT1,ACIN1,0,22,0,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,0
+A,A_02,ANK3,CHAMP1,0,43,0,CHAMP1,ANK3,0,4,0,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,0
+A,A_03,ANKHD1,NFKB1,0,30,0,NFKB1,ANKHD1,0,8,0,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,0
+A,A_04,ARID1B,ATP2A2,1,29,0.034482758620689655,ATP2A2,ARID1B,0,14,0,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,3.4482758620689653
+A,A_05,CACNA1C,CAMK2A,1,23,0.043478260869565216,CAMK2A,CACNA1C,0,7,0,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,4.3478260869565215
+A,A_06,CAMSAP2,USP15,0,14,0,USP15,CAMSAP2,0,13,0,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,0
+A,A_07,CHD4,HDAC4,0,35,0,HDAC4,CHD4,0,16,0,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,0
+A,A_08,COL2A1,AP2M1,8,26,0.3076923076923077,AP2M1,COL2A1,0,5,0,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,30.76923076923077
+A,A_09,DDB1,BMPR1A,0,18,0,BMPR1A,DDB1,3,7,0.42857142857142855,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,-42.857142857142854
+A,A_10,EIF4G3,BCLAF1,0,22,0,BCLAF1,EIF4G3,0,10,0,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,0
+A,A_11,KALRN,PBRM1,0,55,0,PBRM1,KALRN,0,16,0,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,0
+A,A_12,KMT2C,LRRC7,5,61,0.08196721311475409,LRRC7,KMT2C,0,16,0,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,8.19672131147541
+A,A_13,MGA,ZNF827,0,36,0,ZNF827,MGA,0,13,0,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,0
+A,A_14,NAV1,RSF1,0,16,0,RSF1,NAV1,0,10,0,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,0
+A,A_15,NSD3,ARID4B,0,20,0,ARID4B,NSD3,0,9,0,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,0
+A,A_16,PCLO,BRD4,0,55,0,BRD4,PCLO,0,15,0,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,0
+A,A_17,PRKDC,RPL17,0,56,0,RPL17,PRKDC,0,1,0,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,0
+A,A_18,SCN2A,MBD5,3,18,0.16666666666666666,MBD5,SCN2A,1,11,0.09090909090909091,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,7.575757575757574
+A,A_19,SCN8A,CMIP,2,21,0.09523809523809523,CMIP,SCN8A,0,8,0,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,9.523809523809524
+A,A_20,SPTBN1,COL1A1,1,32,0.03125,COL1A1,SPTBN1,10,21,0.47619047619047616,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,-44.49404761904761
+A,A_21,SRRM2,SALL4,1,29,0.034482758620689655,SALL4,SRRM2,0,6,0,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,3.4482758620689653
+A,A_22,TANC2,TRIM28,0,22,0,TRIM28,TANC2,0,8,0,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,0
+A,A_23,TNRC6C,HNRNPUL1,0,21,0,HNRNPUL1,TNRC6C,0,12,0,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,0
+A,A_24,TRIO,NCAM1,3,58,0.05172413793103448,NCAM1,TRIO,0,14,0,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,5.172413793103448
+A,A_25,TSC2,PTPRD,0,29,0,PTPRD,TSC2,0,31,0,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,0
+A,A_26,UBAP2L,EHMT1,0,12,0,EHMT1,UBAP2L,1,15,0.06666666666666667,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,-6.666666666666667
+A,A_27,UNC79,AHDC1,0,35,0,AHDC1,UNC79,1,7,0.14285714285714285,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,-14.285714285714285
+A,A_28,VCAN,SRCAP,0,43,0,SRCAP,VCAN,3,46,0.06521739130434782,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,-6.521739130434782
+A,A_29,WNK1,CTNND2,0,37,0,CTNND2,WNK1,0,20,0,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,0
+A,A_30,ZFHX3,IGF2BP1,2,42,0.047619047619047616,IGF2BP1,ZFHX3,0,7,0,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,4.761904761904762
+A,A_31,ZMYM4,DLGAP1,0,29,0,DLGAP1,ZMYM4,0,11,0,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,0
+A,A_01,ACIN1,DNMT1,0,0,NA,DNMT1,ACIN1,0,0,NA,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,FALSE,NA
+A,A_02,ANK3,CHAMP1,0,0,NA,CHAMP1,ANK3,0,4,0,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,FALSE,NA
+A,A_03,ANKHD1,NFKB1,0,0,NA,NFKB1,ANKHD1,0,11,0,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,FALSE,NA
+A,A_04,ARID1B,ATP2A2,1,70,0.014285714285714285,ATP2A2,ARID1B,0,0,NA,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,FALSE,NA
+A,A_05,CACNA1C,CAMK2A,1,3,0.3333333333333333,CAMK2A,CACNA1C,0,0,NA,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,FALSE,NA
+A,A_06,CAMSAP2,USP15,0,0,NA,USP15,CAMSAP2,0,0,NA,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,FALSE,NA
+A,A_07,CHD4,HDAC4,0,0,NA,HDAC4,CHD4,0,0,NA,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,FALSE,NA
+A,A_08,COL2A1,AP2M1,8,89,0.0898876404494382,AP2M1,COL2A1,0,0,NA,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,FALSE,NA
+A,A_09,DDB1,BMPR1A,0,0,NA,BMPR1A,DDB1,3,56,0.05357142857142857,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,FALSE,NA
+A,A_10,EIF4G3,BCLAF1,0,0,NA,BCLAF1,EIF4G3,0,0,NA,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,FALSE,NA
+A,A_11,KALRN,PBRM1,0,0,NA,PBRM1,KALRN,0,0,NA,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,FALSE,NA
+A,A_12,KMT2C,LRRC7,5,14,0.35714285714285715,LRRC7,KMT2C,0,0,NA,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,FALSE,NA
+A,A_13,MGA,ZNF827,0,0,NA,ZNF827,MGA,0,0,NA,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,FALSE,NA
+A,A_14,NAV1,RSF1,0,0,NA,RSF1,NAV1,0,0,NA,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,FALSE,NA
+A,A_15,NSD3,ARID4B,0,0,NA,ARID4B,NSD3,0,0,NA,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,FALSE,NA
+A,A_16,PCLO,BRD4,0,0,NA,BRD4,PCLO,0,0,NA,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,FALSE,NA
+A,A_17,PRKDC,RPL17,0,0,NA,RPL17,PRKDC,0,0,NA,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,FALSE,NA
+A,A_18,SCN2A,MBD5,3,29,0.10344827586206896,MBD5,SCN2A,1,12,0.08333333333333333,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,TRUE,2.0114942528735638
+A,A_19,SCN8A,CMIP,2,11,0.18181818181818182,CMIP,SCN8A,0,0,NA,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,FALSE,NA
+A,A_20,SPTBN1,COL1A1,1,4,0.25,COL1A1,SPTBN1,10,145,0.06896551724137931,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,TRUE,18.103448275862068
+A,A_21,SRRM2,SALL4,1,4,0.25,SALL4,SRRM2,0,3,0,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,TRUE,25
+A,A_22,TANC2,TRIM28,0,0,NA,TRIM28,TANC2,0,1,0,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,FALSE,NA
+A,A_23,TNRC6C,HNRNPUL1,0,0,NA,HNRNPUL1,TNRC6C,0,0,NA,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,FALSE,NA
+A,A_24,TRIO,NCAM1,3,10,0.3,NCAM1,TRIO,0,0,NA,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,FALSE,NA
+A,A_25,TSC2,PTPRD,0,205,0,PTPRD,TSC2,0,0,NA,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,FALSE,NA
+A,A_26,UBAP2L,EHMT1,0,1,0,EHMT1,UBAP2L,1,25,0.04,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,TRUE,-4
+A,A_27,UNC79,AHDC1,0,0,NA,AHDC1,UNC79,1,10,0.1,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,FALSE,NA
+A,A_28,VCAN,SRCAP,0,4,0,SRCAP,VCAN,3,10,0.3,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,TRUE,-30
+A,A_29,WNK1,CTNND2,0,0,NA,CTNND2,WNK1,0,0,NA,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,FALSE,NA
+A,A_30,ZFHX3,IGF2BP1,2,2,1,IGF2BP1,ZFHX3,0,0,NA,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,FALSE,NA
+A,A_31,ZMYM4,DLGAP1,0,0,NA,DLGAP1,ZMYM4,0,0,NA,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,FALSE,NA
+A,A_01,ACIN1,DNMT1,0,14,0,DNMT1,ACIN1,0,22,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,0
+A,A_02,ANK3,CHAMP1,2,43,0.046511627906976744,CHAMP1,ANK3,0,4,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,4.651162790697675
+A,A_03,ANKHD1,NFKB1,0,30,0,NFKB1,ANKHD1,1,8,0.125,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,-12.5
+A,A_04,ARID1B,ATP2A2,1,29,0.034482758620689655,ATP2A2,ARID1B,1,14,0.07142857142857142,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,-3.694581280788177
+A,A_05,CACNA1C,CAMK2A,1,23,0.043478260869565216,CAMK2A,CACNA1C,1,7,0.14285714285714285,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,-9.937888198757763
+A,A_06,CAMSAP2,USP15,0,14,0,USP15,CAMSAP2,0,13,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,0
+A,A_07,CHD4,HDAC4,2,35,0.05714285714285714,HDAC4,CHD4,0,16,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,5.714285714285714
+A,A_08,COL2A1,AP2M1,16,26,0.6153846153846154,AP2M1,COL2A1,0,5,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,61.53846153846154
+A,A_09,DDB1,BMPR1A,0,18,0,BMPR1A,DDB1,5,7,0.7142857142857143,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,-71.42857142857143
+A,A_10,EIF4G3,BCLAF1,0,22,0,BCLAF1,EIF4G3,0,10,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,0
+A,A_11,KALRN,PBRM1,0,55,0,PBRM1,KALRN,0,16,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,0
+A,A_12,KMT2C,LRRC7,8,61,0.13114754098360656,LRRC7,KMT2C,0,16,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,13.114754098360656
+A,A_13,MGA,ZNF827,0,36,0,ZNF827,MGA,0,13,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,0
+A,A_14,NAV1,RSF1,0,16,0,RSF1,NAV1,0,10,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,0
+A,A_15,NSD3,ARID4B,0,20,0,ARID4B,NSD3,0,9,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,0
+A,A_16,PCLO,BRD4,2,55,0.03636363636363636,BRD4,PCLO,0,15,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,3.6363636363636362
+A,A_17,PRKDC,RPL17,0,56,0,RPL17,PRKDC,0,1,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,0
+A,A_18,SCN2A,MBD5,8,18,0.4444444444444444,MBD5,SCN2A,1,11,0.09090909090909091,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,35.35353535353535
+A,A_19,SCN8A,CMIP,4,21,0.19047619047619047,CMIP,SCN8A,0,8,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,19.047619047619047
+A,A_20,SPTBN1,COL1A1,4,32,0.125,COL1A1,SPTBN1,12,21,0.5714285714285714,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,-44.64285714285714
+A,A_21,SRRM2,SALL4,3,29,0.10344827586206896,SALL4,SRRM2,1,6,0.16666666666666666,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,-6.321839080459769
+A,A_22,TANC2,TRIM28,1,22,0.045454545454545456,TRIM28,TANC2,0,8,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,4.545454545454546
+A,A_23,TNRC6C,HNRNPUL1,0,21,0,HNRNPUL1,TNRC6C,0,12,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,0
+A,A_24,TRIO,NCAM1,8,58,0.13793103448275862,NCAM1,TRIO,0,14,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,13.793103448275861
+A,A_25,TSC2,PTPRD,6,29,0.20689655172413793,PTPRD,TSC2,0,31,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,20.689655172413794
+A,A_26,UBAP2L,EHMT1,0,12,0,EHMT1,UBAP2L,4,15,0.26666666666666666,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,-26.666666666666668
+A,A_27,UNC79,AHDC1,1,35,0.02857142857142857,AHDC1,UNC79,2,7,0.2857142857142857,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,-25.71428571428571
+A,A_28,VCAN,SRCAP,1,43,0.023255813953488372,SRCAP,VCAN,5,46,0.10869565217391304,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,-8.543983822042467
+A,A_29,WNK1,CTNND2,5,37,0.13513513513513514,CTNND2,WNK1,0,20,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,13.513513513513514
+A,A_30,ZFHX3,IGF2BP1,4,42,0.09523809523809523,IGF2BP1,ZFHX3,0,7,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,9.523809523809524
+A,A_31,ZMYM4,DLGAP1,0,29,0,DLGAP1,ZMYM4,0,11,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,0
+A,A_01,ACIN1,DNMT1,0,0,NA,DNMT1,ACIN1,0,1,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_02,ANK3,CHAMP1,2,12,0.16666666666666666,CHAMP1,ANK3,0,17,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,TRUE,16.666666666666664
+A,A_03,ANKHD1,NFKB1,0,0,NA,NFKB1,ANKHD1,1,66,0.015151515151515152,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_04,ARID1B,ATP2A2,1,203,0.0049261083743842365,ATP2A2,ARID1B,1,17,0.058823529411764705,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,TRUE,-5.389742103738047
+A,A_05,CACNA1C,CAMK2A,1,23,0.043478260869565216,CAMK2A,CACNA1C,1,9,0.1111111111111111,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,TRUE,-6.763285024154589
+A,A_06,CAMSAP2,USP15,0,0,NA,USP15,CAMSAP2,0,0,NA,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_07,CHD4,HDAC4,2,11,0.18181818181818182,HDAC4,CHD4,0,2,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,TRUE,18.181818181818183
+A,A_08,COL2A1,AP2M1,16,274,0.058394160583941604,AP2M1,COL2A1,0,0,NA,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_09,DDB1,BMPR1A,0,0,NA,BMPR1A,DDB1,5,107,0.04672897196261682,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_10,EIF4G3,BCLAF1,0,0,NA,BCLAF1,EIF4G3,0,0,NA,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_11,KALRN,PBRM1,0,0,NA,PBRM1,KALRN,0,0,NA,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_12,KMT2C,LRRC7,8,75,0.10666666666666667,LRRC7,KMT2C,0,4,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,TRUE,10.666666666666668
+A,A_13,MGA,ZNF827,0,0,NA,ZNF827,MGA,0,0,NA,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_14,NAV1,RSF1,0,0,NA,RSF1,NAV1,0,0,NA,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_15,NSD3,ARID4B,0,0,NA,ARID4B,NSD3,0,0,NA,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_16,PCLO,BRD4,2,39,0.05128205128205128,BRD4,PCLO,0,9,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,TRUE,5.128205128205128
+A,A_17,PRKDC,RPL17,0,0,NA,RPL17,PRKDC,0,0,NA,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_18,SCN2A,MBD5,8,124,0.06451612903225806,MBD5,SCN2A,1,47,0.02127659574468085,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,TRUE,4.323953328757721
+A,A_19,SCN8A,CMIP,4,38,0.10526315789473684,CMIP,SCN8A,0,0,NA,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_20,SPTBN1,COL1A1,4,34,0.11764705882352941,COL1A1,SPTBN1,12,369,0.032520325203252036,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,TRUE,8.512673362027737
+A,A_21,SRRM2,SALL4,3,36,0.08333333333333333,SALL4,SRRM2,1,14,0.07142857142857142,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,TRUE,1.1904761904761905
+A,A_22,TANC2,TRIM28,1,26,0.038461538461538464,TRIM28,TANC2,0,8,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,TRUE,3.8461538461538463
+A,A_23,TNRC6C,HNRNPUL1,0,0,NA,HNRNPUL1,TNRC6C,0,0,NA,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_24,TRIO,NCAM1,8,70,0.11428571428571428,NCAM1,TRIO,0,0,NA,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_25,TSC2,PTPRD,6,475,0.01263157894736842,PTPRD,TSC2,0,0,NA,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_26,UBAP2L,EHMT1,0,4,0,EHMT1,UBAP2L,4,99,0.04040404040404041,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,TRUE,-4.040404040404041
+A,A_27,UNC79,AHDC1,1,11,0.09090909090909091,AHDC1,UNC79,2,44,0.045454545454545456,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,TRUE,4.545454545454546
+A,A_28,VCAN,SRCAP,1,12,0.08333333333333333,SRCAP,VCAN,5,31,0.16129032258064516,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,TRUE,-7.795698924731183
+A,A_29,WNK1,CTNND2,5,11,0.45454545454545453,CTNND2,WNK1,0,7,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,TRUE,45.45454545454545
+A,A_30,ZFHX3,IGF2BP1,4,28,0.14285714285714285,IGF2BP1,ZFHX3,0,0,NA,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_31,ZMYM4,DLGAP1,0,0,NA,DLGAP1,ZMYM4,0,0,NA,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_01,ACIN1,DNMT1,0,14,0,DNMT1,ACIN1,0,22,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,0
+A,A_02,ANK3,CHAMP1,2,43,0.046511627906976744,CHAMP1,ANK3,0,4,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,4.651162790697675
+A,A_03,ANKHD1,NFKB1,0,30,0,NFKB1,ANKHD1,1,8,0.125,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,-12.5
+A,A_04,ARID1B,ATP2A2,1,29,0.034482758620689655,ATP2A2,ARID1B,1,14,0.07142857142857142,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,-3.694581280788177
+A,A_05,CACNA1C,CAMK2A,1,23,0.043478260869565216,CAMK2A,CACNA1C,1,7,0.14285714285714285,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,-9.937888198757763
+A,A_06,CAMSAP2,USP15,0,14,0,USP15,CAMSAP2,0,13,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,0
+A,A_07,CHD4,HDAC4,2,35,0.05714285714285714,HDAC4,CHD4,0,16,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,5.714285714285714
+A,A_08,COL2A1,AP2M1,17,26,0.6538461538461539,AP2M1,COL2A1,0,5,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,65.38461538461539
+A,A_09,DDB1,BMPR1A,0,18,0,BMPR1A,DDB1,5,7,0.7142857142857143,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,-71.42857142857143
+A,A_10,EIF4G3,BCLAF1,0,22,0,BCLAF1,EIF4G3,0,10,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,0
+A,A_11,KALRN,PBRM1,0,55,0,PBRM1,KALRN,0,16,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,0
+A,A_12,KMT2C,LRRC7,8,61,0.13114754098360656,LRRC7,KMT2C,0,16,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,13.114754098360656
+A,A_13,MGA,ZNF827,1,36,0.027777777777777776,ZNF827,MGA,0,13,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,2.7777777777777777
+A,A_14,NAV1,RSF1,0,16,0,RSF1,NAV1,0,10,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,0
+A,A_15,NSD3,ARID4B,0,20,0,ARID4B,NSD3,0,9,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,0
+A,A_16,PCLO,BRD4,2,55,0.03636363636363636,BRD4,PCLO,0,15,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,3.6363636363636362
+A,A_17,PRKDC,RPL17,0,56,0,RPL17,PRKDC,0,1,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,0
+A,A_18,SCN2A,MBD5,8,18,0.4444444444444444,MBD5,SCN2A,1,11,0.09090909090909091,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,35.35353535353535
+A,A_19,SCN8A,CMIP,4,21,0.19047619047619047,CMIP,SCN8A,0,8,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,19.047619047619047
+A,A_20,SPTBN1,COL1A1,4,32,0.125,COL1A1,SPTBN1,12,21,0.5714285714285714,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,-44.64285714285714
+A,A_21,SRRM2,SALL4,3,29,0.10344827586206896,SALL4,SRRM2,1,6,0.16666666666666666,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,-6.321839080459769
+A,A_22,TANC2,TRIM28,2,22,0.09090909090909091,TRIM28,TANC2,0,8,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,9.090909090909092
+A,A_23,TNRC6C,HNRNPUL1,0,21,0,HNRNPUL1,TNRC6C,0,12,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,0
+A,A_24,TRIO,NCAM1,8,58,0.13793103448275862,NCAM1,TRIO,0,14,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,13.793103448275861
+A,A_25,TSC2,PTPRD,6,29,0.20689655172413793,PTPRD,TSC2,0,31,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,20.689655172413794
+A,A_26,UBAP2L,EHMT1,0,12,0,EHMT1,UBAP2L,4,15,0.26666666666666666,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,-26.666666666666668
+A,A_27,UNC79,AHDC1,1,35,0.02857142857142857,AHDC1,UNC79,2,7,0.2857142857142857,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,-25.71428571428571
+A,A_28,VCAN,SRCAP,1,43,0.023255813953488372,SRCAP,VCAN,6,46,0.13043478260869565,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,-10.717896865520729
+A,A_29,WNK1,CTNND2,5,37,0.13513513513513514,CTNND2,WNK1,0,20,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,13.513513513513514
+A,A_30,ZFHX3,IGF2BP1,4,42,0.09523809523809523,IGF2BP1,ZFHX3,0,7,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,9.523809523809524
+A,A_31,ZMYM4,DLGAP1,0,29,0,DLGAP1,ZMYM4,0,11,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,0
+A,A_01,ACIN1,DNMT1,0,0,NA,DNMT1,ACIN1,0,1,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_02,ANK3,CHAMP1,2,12,0.16666666666666666,CHAMP1,ANK3,0,22,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,TRUE,16.666666666666664
+A,A_03,ANKHD1,NFKB1,0,0,NA,NFKB1,ANKHD1,1,67,0.014925373134328358,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_04,ARID1B,ATP2A2,1,219,0.0045662100456621,ATP2A2,ARID1B,1,21,0.047619047619047616,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,TRUE,-4.305283757338552
+A,A_05,CACNA1C,CAMK2A,1,23,0.043478260869565216,CAMK2A,CACNA1C,1,10,0.1,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,TRUE,-5.6521739130434785
+A,A_06,CAMSAP2,USP15,0,0,NA,USP15,CAMSAP2,0,0,NA,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_07,CHD4,HDAC4,2,12,0.16666666666666666,HDAC4,CHD4,0,2,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,TRUE,16.666666666666664
+A,A_08,COL2A1,AP2M1,17,287,0.059233449477351915,AP2M1,COL2A1,0,0,NA,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_09,DDB1,BMPR1A,0,0,NA,BMPR1A,DDB1,5,109,0.045871559633027525,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_10,EIF4G3,BCLAF1,0,0,NA,BCLAF1,EIF4G3,0,0,NA,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_11,KALRN,PBRM1,0,0,NA,PBRM1,KALRN,0,0,NA,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_12,KMT2C,LRRC7,8,78,0.10256410256410256,LRRC7,KMT2C,0,4,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,TRUE,10.256410256410255
+A,A_13,MGA,ZNF827,1,1,1,ZNF827,MGA,0,0,NA,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_14,NAV1,RSF1,0,0,NA,RSF1,NAV1,0,0,NA,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_15,NSD3,ARID4B,0,0,NA,ARID4B,NSD3,0,0,NA,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_16,PCLO,BRD4,2,40,0.05,BRD4,PCLO,0,9,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,TRUE,5
+A,A_17,PRKDC,RPL17,0,0,NA,RPL17,PRKDC,0,0,NA,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_18,SCN2A,MBD5,8,131,0.061068702290076333,MBD5,SCN2A,1,47,0.02127659574468085,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,TRUE,3.9792106545395485
+A,A_19,SCN8A,CMIP,4,38,0.10526315789473684,CMIP,SCN8A,0,0,NA,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_20,SPTBN1,COL1A1,4,37,0.10810810810810811,COL1A1,SPTBN1,12,381,0.031496062992125984,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,TRUE,7.661204511598213
+A,A_21,SRRM2,SALL4,3,36,0.08333333333333333,SALL4,SRRM2,1,16,0.0625,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,TRUE,2.083333333333333
+A,A_22,TANC2,TRIM28,2,33,0.06060606060606061,TRIM28,TANC2,0,9,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,TRUE,6.0606060606060606
+A,A_23,TNRC6C,HNRNPUL1,0,0,NA,HNRNPUL1,TNRC6C,0,0,NA,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_24,TRIO,NCAM1,8,75,0.10666666666666667,NCAM1,TRIO,0,0,NA,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_25,TSC2,PTPRD,6,482,0.012448132780082987,PTPRD,TSC2,0,0,NA,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_26,UBAP2L,EHMT1,0,7,0,EHMT1,UBAP2L,4,100,0.04,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,TRUE,-4
+A,A_27,UNC79,AHDC1,1,11,0.09090909090909091,AHDC1,UNC79,2,49,0.04081632653061224,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,TRUE,5.009276437847867
+A,A_28,VCAN,SRCAP,1,14,0.07142857142857142,SRCAP,VCAN,6,39,0.15384615384615385,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,TRUE,-8.241758241758243
+A,A_29,WNK1,CTNND2,5,11,0.45454545454545453,CTNND2,WNK1,0,7,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,TRUE,45.45454545454545
+A,A_30,ZFHX3,IGF2BP1,4,29,0.13793103448275862,IGF2BP1,ZFHX3,0,0,NA,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_31,ZMYM4,DLGAP1,0,0,NA,DLGAP1,ZMYM4,0,0,NA,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_01,ACIN1,DNMT1,0,14,0,DNMT1,ACIN1,0,22,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,0
+A,A_02,ANK3,CHAMP1,0,43,0,CHAMP1,ANK3,0,4,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,0
+A,A_03,ANKHD1,NFKB1,0,30,0,NFKB1,ANKHD1,0,8,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,0
+A,A_04,ARID1B,ATP2A2,1,29,0.034482758620689655,ATP2A2,ARID1B,0,14,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,3.4482758620689653
+A,A_05,CACNA1C,CAMK2A,1,23,0.043478260869565216,CAMK2A,CACNA1C,0,7,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,4.3478260869565215
+A,A_06,CAMSAP2,USP15,0,14,0,USP15,CAMSAP2,0,13,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,0
+A,A_07,CHD4,HDAC4,0,35,0,HDAC4,CHD4,0,16,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,0
+A,A_08,COL2A1,AP2M1,8,26,0.3076923076923077,AP2M1,COL2A1,0,5,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,30.76923076923077
+A,A_09,DDB1,BMPR1A,0,18,0,BMPR1A,DDB1,3,7,0.42857142857142855,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,-42.857142857142854
+A,A_10,EIF4G3,BCLAF1,0,22,0,BCLAF1,EIF4G3,0,10,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,0
+A,A_11,KALRN,PBRM1,0,55,0,PBRM1,KALRN,0,16,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,0
+A,A_12,KMT2C,LRRC7,5,61,0.08196721311475409,LRRC7,KMT2C,0,16,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,8.19672131147541
+A,A_13,MGA,ZNF827,0,36,0,ZNF827,MGA,0,13,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,0
+A,A_14,NAV1,RSF1,0,16,0,RSF1,NAV1,0,10,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,0
+A,A_15,NSD3,ARID4B,0,20,0,ARID4B,NSD3,0,9,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,0
+A,A_16,PCLO,BRD4,0,55,0,BRD4,PCLO,0,15,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,0
+A,A_17,PRKDC,RPL17,0,56,0,RPL17,PRKDC,0,1,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,0
+A,A_18,SCN2A,MBD5,3,18,0.16666666666666666,MBD5,SCN2A,1,11,0.09090909090909091,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,7.575757575757574
+A,A_19,SCN8A,CMIP,2,21,0.09523809523809523,CMIP,SCN8A,0,8,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,9.523809523809524
+A,A_20,SPTBN1,COL1A1,1,32,0.03125,COL1A1,SPTBN1,10,21,0.47619047619047616,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,-44.49404761904761
+A,A_21,SRRM2,SALL4,1,29,0.034482758620689655,SALL4,SRRM2,0,6,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,3.4482758620689653
+A,A_22,TANC2,TRIM28,0,22,0,TRIM28,TANC2,0,8,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,0
+A,A_23,TNRC6C,HNRNPUL1,0,21,0,HNRNPUL1,TNRC6C,0,12,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,0
+A,A_24,TRIO,NCAM1,3,58,0.05172413793103448,NCAM1,TRIO,0,14,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,5.172413793103448
+A,A_25,TSC2,PTPRD,0,29,0,PTPRD,TSC2,0,31,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,0
+A,A_26,UBAP2L,EHMT1,0,12,0,EHMT1,UBAP2L,1,15,0.06666666666666667,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,-6.666666666666667
+A,A_27,UNC79,AHDC1,0,35,0,AHDC1,UNC79,1,7,0.14285714285714285,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,-14.285714285714285
+A,A_28,VCAN,SRCAP,0,43,0,SRCAP,VCAN,3,46,0.06521739130434782,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,-6.521739130434782
+A,A_29,WNK1,CTNND2,0,37,0,CTNND2,WNK1,0,20,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,0
+A,A_30,ZFHX3,IGF2BP1,2,42,0.047619047619047616,IGF2BP1,ZFHX3,0,7,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,4.761904761904762
+A,A_31,ZMYM4,DLGAP1,0,29,0,DLGAP1,ZMYM4,0,11,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,0
+A,A_01,ACIN1,DNMT1,0,0,NA,DNMT1,ACIN1,0,0,NA,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_02,ANK3,CHAMP1,0,0,NA,CHAMP1,ANK3,0,4,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_03,ANKHD1,NFKB1,0,0,NA,NFKB1,ANKHD1,0,11,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_04,ARID1B,ATP2A2,1,70,0.014285714285714285,ATP2A2,ARID1B,0,0,NA,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_05,CACNA1C,CAMK2A,1,3,0.3333333333333333,CAMK2A,CACNA1C,0,0,NA,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_06,CAMSAP2,USP15,0,0,NA,USP15,CAMSAP2,0,0,NA,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_07,CHD4,HDAC4,0,0,NA,HDAC4,CHD4,0,0,NA,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_08,COL2A1,AP2M1,8,89,0.0898876404494382,AP2M1,COL2A1,0,0,NA,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_09,DDB1,BMPR1A,0,0,NA,BMPR1A,DDB1,3,56,0.05357142857142857,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_10,EIF4G3,BCLAF1,0,0,NA,BCLAF1,EIF4G3,0,0,NA,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_11,KALRN,PBRM1,0,0,NA,PBRM1,KALRN,0,0,NA,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_12,KMT2C,LRRC7,5,14,0.35714285714285715,LRRC7,KMT2C,0,0,NA,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_13,MGA,ZNF827,0,0,NA,ZNF827,MGA,0,0,NA,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_14,NAV1,RSF1,0,0,NA,RSF1,NAV1,0,0,NA,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_15,NSD3,ARID4B,0,0,NA,ARID4B,NSD3,0,0,NA,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_16,PCLO,BRD4,0,0,NA,BRD4,PCLO,0,0,NA,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_17,PRKDC,RPL17,0,0,NA,RPL17,PRKDC,0,0,NA,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_18,SCN2A,MBD5,3,29,0.10344827586206896,MBD5,SCN2A,1,12,0.08333333333333333,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,TRUE,2.0114942528735638
+A,A_19,SCN8A,CMIP,2,11,0.18181818181818182,CMIP,SCN8A,0,0,NA,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_20,SPTBN1,COL1A1,1,4,0.25,COL1A1,SPTBN1,10,145,0.06896551724137931,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,TRUE,18.103448275862068
+A,A_21,SRRM2,SALL4,1,4,0.25,SALL4,SRRM2,0,3,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,TRUE,25
+A,A_22,TANC2,TRIM28,0,0,NA,TRIM28,TANC2,0,1,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_23,TNRC6C,HNRNPUL1,0,0,NA,HNRNPUL1,TNRC6C,0,0,NA,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_24,TRIO,NCAM1,3,10,0.3,NCAM1,TRIO,0,0,NA,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_25,TSC2,PTPRD,0,205,0,PTPRD,TSC2,0,0,NA,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_26,UBAP2L,EHMT1,0,1,0,EHMT1,UBAP2L,1,25,0.04,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,TRUE,-4
+A,A_27,UNC79,AHDC1,0,0,NA,AHDC1,UNC79,1,10,0.1,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_28,VCAN,SRCAP,0,4,0,SRCAP,VCAN,3,10,0.3,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,TRUE,-30
+A,A_29,WNK1,CTNND2,0,0,NA,CTNND2,WNK1,0,0,NA,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_30,ZFHX3,IGF2BP1,2,2,1,IGF2BP1,ZFHX3,0,0,NA,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,FALSE,NA
+A,A_31,ZMYM4,DLGAP1,0,0,NA,DLGAP1,ZMYM4,0,0,NA,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_01,ACIN1,GIGYF2,0,14,0,GIGYF2,ACIN1,0,12,0,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,0
+B,B_02,ANKHD1,SETD2,0,30,0,SETD2,ANKHD1,0,28,0,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,0
+B,B_03,ARID1B,PTPRD,1,29,0.034482758620689655,PTPRD,ARID1B,0,31,0,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,3.4482758620689653
+B,B_04,CAMSAP2,BRD4,0,14,0,BRD4,CAMSAP2,0,15,0,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,0
+B,B_05,CHD4,TULP4,0,35,0,TULP4,CHD4,0,16,0,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,0
+B,B_06,COL2A1,DCAF1,8,26,0.3076923076923077,DCAF1,COL2A1,0,13,0,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,30.76923076923077
+B,B_07,DDB1,UBN1,0,18,0,UBN1,DDB1,0,13,0,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,0
+B,B_08,EIF4G3,RBBP6,0,22,0,RBBP6,EIF4G3,0,25,0,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,0
+B,B_09,NAV1,CKAP5,0,16,0,CKAP5,NAV1,0,19,0,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,0
+B,B_10,NSD3,NUP153,0,20,0,NUP153,NSD3,0,11,0,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,0
+B,B_11,SCN2A,MYH9,3,18,0.16666666666666666,MYH9,SCN2A,1,29,0.034482758620689655,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,13.218390804597702
+B,B_12,SPTBN1,JMJD1C,1,32,0.03125,JMJD1C,SPTBN1,0,22,0,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,3.125
+B,B_13,TANC2,CHD2,0,22,0,CHD2,TANC2,4,24,0.16666666666666666,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,-16.666666666666664
+B,B_14,TNRC6C,LRRC7,0,21,0,LRRC7,TNRC6C,0,16,0,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,0
+B,B_15,TSC2,POGZ,0,29,0,POGZ,TSC2,3,14,0.21428571428571427,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,-21.428571428571427
+B,B_16,UBAP2L,IPO5,0,12,0,IPO5,UBAP2L,0,6,0,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,0
+B,B_17,UNC79,EP300,0,35,0,EP300,UNC79,0,30,0,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,0
+B,B_18,VCAN,SRCAP,0,43,0,SRCAP,VCAN,3,46,0.06521739130434782,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,-6.521739130434782
+B,B_19,WNK1,ZNF407,0,37,0,ZNF407,WNK1,0,19,0,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,0
+B,B_20,ZMYM4,PBRM1,0,29,0,PBRM1,ZMYM4,0,16,0,eligible_ge2,P/LP with >=2 review stars,Primary,Population-to-ClinVar,TRUE,0
+B,B_01,ACIN1,GIGYF2,0,0,NA,GIGYF2,ACIN1,0,0,NA,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,FALSE,NA
+B,B_02,ANKHD1,SETD2,0,0,NA,SETD2,ANKHD1,0,3,0,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,FALSE,NA
+B,B_03,ARID1B,PTPRD,1,70,0.014285714285714285,PTPRD,ARID1B,0,0,NA,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,FALSE,NA
+B,B_04,CAMSAP2,BRD4,0,0,NA,BRD4,CAMSAP2,0,0,NA,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,FALSE,NA
+B,B_05,CHD4,TULP4,0,0,NA,TULP4,CHD4,0,0,NA,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,FALSE,NA
+B,B_06,COL2A1,DCAF1,8,89,0.0898876404494382,DCAF1,COL2A1,0,0,NA,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,FALSE,NA
+B,B_07,DDB1,UBN1,0,0,NA,UBN1,DDB1,0,0,NA,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,FALSE,NA
+B,B_08,EIF4G3,RBBP6,0,0,NA,RBBP6,EIF4G3,0,0,NA,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,FALSE,NA
+B,B_09,NAV1,CKAP5,0,0,NA,CKAP5,NAV1,0,0,NA,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,FALSE,NA
+B,B_10,NSD3,NUP153,0,0,NA,NUP153,NSD3,0,0,NA,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,FALSE,NA
+B,B_11,SCN2A,MYH9,3,29,0.10344827586206896,MYH9,SCN2A,1,1,1,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,TRUE,-89.65517241379311
+B,B_12,SPTBN1,JMJD1C,1,4,0.25,JMJD1C,SPTBN1,0,0,NA,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,FALSE,NA
+B,B_13,TANC2,CHD2,0,0,NA,CHD2,TANC2,4,34,0.11764705882352941,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,FALSE,NA
+B,B_14,TNRC6C,LRRC7,0,0,NA,LRRC7,TNRC6C,0,0,NA,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,FALSE,NA
+B,B_15,TSC2,POGZ,0,205,0,POGZ,TSC2,3,21,0.14285714285714285,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,TRUE,-14.285714285714285
+B,B_16,UBAP2L,IPO5,0,1,0,IPO5,UBAP2L,0,0,NA,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,FALSE,NA
+B,B_17,UNC79,EP300,0,0,NA,EP300,UNC79,0,13,0,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,FALSE,NA
+B,B_18,VCAN,SRCAP,0,4,0,SRCAP,VCAN,3,10,0.3,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,TRUE,-30
+B,B_19,WNK1,ZNF407,0,0,NA,ZNF407,WNK1,0,0,NA,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,FALSE,NA
+B,B_20,ZMYM4,PBRM1,0,0,NA,PBRM1,ZMYM4,0,0,NA,eligible_ge2,P/LP with >=2 review stars,Primary,ClinVar-to-population,FALSE,NA
+B,B_01,ACIN1,GIGYF2,0,14,0,GIGYF2,ACIN1,0,12,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,0
+B,B_02,ANKHD1,SETD2,0,30,0,SETD2,ANKHD1,2,28,0.07142857142857142,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,-7.142857142857142
+B,B_03,ARID1B,PTPRD,1,29,0.034482758620689655,PTPRD,ARID1B,0,31,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,3.4482758620689653
+B,B_04,CAMSAP2,BRD4,0,14,0,BRD4,CAMSAP2,0,15,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,0
+B,B_05,CHD4,TULP4,2,35,0.05714285714285714,TULP4,CHD4,0,16,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,5.714285714285714
+B,B_06,COL2A1,DCAF1,16,26,0.6153846153846154,DCAF1,COL2A1,0,13,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,61.53846153846154
+B,B_07,DDB1,UBN1,0,18,0,UBN1,DDB1,0,13,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,0
+B,B_08,EIF4G3,RBBP6,0,22,0,RBBP6,EIF4G3,0,25,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,0
+B,B_09,NAV1,CKAP5,0,16,0,CKAP5,NAV1,0,19,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,0
+B,B_10,NSD3,NUP153,0,20,0,NUP153,NSD3,0,11,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,0
+B,B_11,SCN2A,MYH9,8,18,0.4444444444444444,MYH9,SCN2A,1,29,0.034482758620689655,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,40.996168582375475
+B,B_12,SPTBN1,JMJD1C,4,32,0.125,JMJD1C,SPTBN1,0,22,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,12.5
+B,B_13,TANC2,CHD2,1,22,0.045454545454545456,CHD2,TANC2,7,24,0.2916666666666667,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,-24.62121212121212
+B,B_14,TNRC6C,LRRC7,0,21,0,LRRC7,TNRC6C,0,16,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,0
+B,B_15,TSC2,POGZ,6,29,0.20689655172413793,POGZ,TSC2,4,14,0.2857142857142857,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,-7.881773399014777
+B,B_16,UBAP2L,IPO5,0,12,0,IPO5,UBAP2L,0,6,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,0
+B,B_17,UNC79,EP300,1,35,0.02857142857142857,EP300,UNC79,1,30,0.03333333333333333,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,-0.4761904761904762
+B,B_18,VCAN,SRCAP,1,43,0.023255813953488372,SRCAP,VCAN,5,46,0.10869565217391304,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,-8.543983822042467
+B,B_19,WNK1,ZNF407,5,37,0.13513513513513514,ZNF407,WNK1,0,19,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,13.513513513513514
+B,B_20,ZMYM4,PBRM1,0,29,0,PBRM1,ZMYM4,0,16,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,Population-to-ClinVar,TRUE,0
+B,B_01,ACIN1,GIGYF2,0,0,NA,GIGYF2,ACIN1,0,1,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_02,ANKHD1,SETD2,0,0,NA,SETD2,ANKHD1,2,33,0.06060606060606061,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_03,ARID1B,PTPRD,1,203,0.0049261083743842365,PTPRD,ARID1B,0,0,NA,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_04,CAMSAP2,BRD4,0,0,NA,BRD4,CAMSAP2,0,9,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_05,CHD4,TULP4,2,11,0.18181818181818182,TULP4,CHD4,0,0,NA,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_06,COL2A1,DCAF1,16,274,0.058394160583941604,DCAF1,COL2A1,0,0,NA,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_07,DDB1,UBN1,0,0,NA,UBN1,DDB1,0,0,NA,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_08,EIF4G3,RBBP6,0,0,NA,RBBP6,EIF4G3,0,0,NA,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_09,NAV1,CKAP5,0,0,NA,CKAP5,NAV1,0,0,NA,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_10,NSD3,NUP153,0,0,NA,NUP153,NSD3,0,0,NA,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_11,SCN2A,MYH9,8,124,0.06451612903225806,MYH9,SCN2A,1,7,0.14285714285714285,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,TRUE,-7.834101382488479
+B,B_12,SPTBN1,JMJD1C,4,34,0.11764705882352941,JMJD1C,SPTBN1,0,0,NA,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_13,TANC2,CHD2,1,26,0.038461538461538464,CHD2,TANC2,7,132,0.05303030303030303,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,TRUE,-1.4568764568764567
+B,B_14,TNRC6C,LRRC7,0,0,NA,LRRC7,TNRC6C,0,4,0,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_15,TSC2,POGZ,6,475,0.01263157894736842,POGZ,TSC2,4,62,0.06451612903225806,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,TRUE,-5.188455008488964
+B,B_16,UBAP2L,IPO5,0,4,0,IPO5,UBAP2L,0,0,NA,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_17,UNC79,EP300,1,11,0.09090909090909091,EP300,UNC79,1,73,0.0136986301369863,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,TRUE,7.721046077210461
+B,B_18,VCAN,SRCAP,1,12,0.08333333333333333,SRCAP,VCAN,5,31,0.16129032258064516,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,TRUE,-7.795698924731183
+B,B_19,WNK1,ZNF407,5,11,0.45454545454545453,ZNF407,WNK1,0,0,NA,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_20,ZMYM4,PBRM1,0,0,NA,PBRM1,ZMYM4,0,0,NA,eligible_ge1,P/LP with >=1 review star,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_01,ACIN1,GIGYF2,0,14,0,GIGYF2,ACIN1,0,12,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,0
+B,B_02,ANKHD1,SETD2,0,30,0,SETD2,ANKHD1,2,28,0.07142857142857142,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,-7.142857142857142
+B,B_03,ARID1B,PTPRD,1,29,0.034482758620689655,PTPRD,ARID1B,0,31,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,3.4482758620689653
+B,B_04,CAMSAP2,BRD4,0,14,0,BRD4,CAMSAP2,0,15,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,0
+B,B_05,CHD4,TULP4,2,35,0.05714285714285714,TULP4,CHD4,0,16,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,5.714285714285714
+B,B_06,COL2A1,DCAF1,17,26,0.6538461538461539,DCAF1,COL2A1,0,13,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,65.38461538461539
+B,B_07,DDB1,UBN1,0,18,0,UBN1,DDB1,0,13,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,0
+B,B_08,EIF4G3,RBBP6,0,22,0,RBBP6,EIF4G3,0,25,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,0
+B,B_09,NAV1,CKAP5,0,16,0,CKAP5,NAV1,0,19,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,0
+B,B_10,NSD3,NUP153,0,20,0,NUP153,NSD3,0,11,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,0
+B,B_11,SCN2A,MYH9,8,18,0.4444444444444444,MYH9,SCN2A,1,29,0.034482758620689655,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,40.996168582375475
+B,B_12,SPTBN1,JMJD1C,4,32,0.125,JMJD1C,SPTBN1,0,22,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,12.5
+B,B_13,TANC2,CHD2,2,22,0.09090909090909091,CHD2,TANC2,7,24,0.2916666666666667,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,-20.075757575757578
+B,B_14,TNRC6C,LRRC7,0,21,0,LRRC7,TNRC6C,0,16,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,0
+B,B_15,TSC2,POGZ,6,29,0.20689655172413793,POGZ,TSC2,4,14,0.2857142857142857,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,-7.881773399014777
+B,B_16,UBAP2L,IPO5,0,12,0,IPO5,UBAP2L,0,6,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,0
+B,B_17,UNC79,EP300,1,35,0.02857142857142857,EP300,UNC79,3,30,0.1,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,-7.142857142857144
+B,B_18,VCAN,SRCAP,1,43,0.023255813953488372,SRCAP,VCAN,6,46,0.13043478260869565,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,-10.717896865520729
+B,B_19,WNK1,ZNF407,5,37,0.13513513513513514,ZNF407,WNK1,0,19,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,13.513513513513514
+B,B_20,ZMYM4,PBRM1,0,29,0,PBRM1,ZMYM4,0,16,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,Population-to-ClinVar,TRUE,0
+B,B_01,ACIN1,GIGYF2,0,0,NA,GIGYF2,ACIN1,0,1,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_02,ANKHD1,SETD2,0,0,NA,SETD2,ANKHD1,2,35,0.05714285714285714,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_03,ARID1B,PTPRD,1,219,0.0045662100456621,PTPRD,ARID1B,0,0,NA,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_04,CAMSAP2,BRD4,0,0,NA,BRD4,CAMSAP2,0,9,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_05,CHD4,TULP4,2,12,0.16666666666666666,TULP4,CHD4,0,0,NA,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_06,COL2A1,DCAF1,17,287,0.059233449477351915,DCAF1,COL2A1,0,0,NA,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_07,DDB1,UBN1,0,0,NA,UBN1,DDB1,0,0,NA,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_08,EIF4G3,RBBP6,0,0,NA,RBBP6,EIF4G3,0,0,NA,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_09,NAV1,CKAP5,0,0,NA,CKAP5,NAV1,0,0,NA,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_10,NSD3,NUP153,0,0,NA,NUP153,NSD3,0,0,NA,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_11,SCN2A,MYH9,8,131,0.061068702290076333,MYH9,SCN2A,1,8,0.125,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,TRUE,-6.393129770992367
+B,B_12,SPTBN1,JMJD1C,4,37,0.10810810810810811,JMJD1C,SPTBN1,0,0,NA,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_13,TANC2,CHD2,2,33,0.06060606060606061,CHD2,TANC2,7,136,0.051470588235294115,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,TRUE,0.9135472370766493
+B,B_14,TNRC6C,LRRC7,0,0,NA,LRRC7,TNRC6C,0,4,0,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_15,TSC2,POGZ,6,482,0.012448132780082987,POGZ,TSC2,4,69,0.057971014492753624,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,TRUE,-4.5522881712670635
+B,B_16,UBAP2L,IPO5,0,7,0,IPO5,UBAP2L,0,0,NA,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_17,UNC79,EP300,1,11,0.09090909090909091,EP300,UNC79,3,80,0.0375,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,TRUE,5.340909090909092
+B,B_18,VCAN,SRCAP,1,14,0.07142857142857142,SRCAP,VCAN,6,39,0.15384615384615385,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,TRUE,-8.241758241758243
+B,B_19,WNK1,ZNF407,5,11,0.45454545454545453,ZNF407,WNK1,0,0,NA,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_20,ZMYM4,PBRM1,0,0,NA,PBRM1,ZMYM4,0,0,NA,eligible_any_stars,P/LP with any recognised review status,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_01,ACIN1,GIGYF2,0,14,0,GIGYF2,ACIN1,0,12,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,0
+B,B_02,ANKHD1,SETD2,0,30,0,SETD2,ANKHD1,0,28,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,0
+B,B_03,ARID1B,PTPRD,1,29,0.034482758620689655,PTPRD,ARID1B,0,31,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,3.4482758620689653
+B,B_04,CAMSAP2,BRD4,0,14,0,BRD4,CAMSAP2,0,15,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,0
+B,B_05,CHD4,TULP4,0,35,0,TULP4,CHD4,0,16,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,0
+B,B_06,COL2A1,DCAF1,8,26,0.3076923076923077,DCAF1,COL2A1,0,13,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,30.76923076923077
+B,B_07,DDB1,UBN1,0,18,0,UBN1,DDB1,0,13,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,0
+B,B_08,EIF4G3,RBBP6,0,22,0,RBBP6,EIF4G3,0,25,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,0
+B,B_09,NAV1,CKAP5,0,16,0,CKAP5,NAV1,0,19,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,0
+B,B_10,NSD3,NUP153,0,20,0,NUP153,NSD3,0,11,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,0
+B,B_11,SCN2A,MYH9,3,18,0.16666666666666666,MYH9,SCN2A,1,29,0.034482758620689655,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,13.218390804597702
+B,B_12,SPTBN1,JMJD1C,1,32,0.03125,JMJD1C,SPTBN1,0,22,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,3.125
+B,B_13,TANC2,CHD2,0,22,0,CHD2,TANC2,4,24,0.16666666666666666,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,-16.666666666666664
+B,B_14,TNRC6C,LRRC7,0,21,0,LRRC7,TNRC6C,0,16,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,0
+B,B_15,TSC2,POGZ,0,29,0,POGZ,TSC2,3,14,0.21428571428571427,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,-21.428571428571427
+B,B_16,UBAP2L,IPO5,0,12,0,IPO5,UBAP2L,0,6,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,0
+B,B_17,UNC79,EP300,0,35,0,EP300,UNC79,0,30,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,0
+B,B_18,VCAN,SRCAP,0,43,0,SRCAP,VCAN,3,46,0.06521739130434782,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,-6.521739130434782
+B,B_19,WNK1,ZNF407,0,37,0,ZNF407,WNK1,0,19,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,0
+B,B_20,ZMYM4,PBRM1,0,29,0,PBRM1,ZMYM4,0,16,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,Population-to-ClinVar,TRUE,0
+B,B_01,ACIN1,GIGYF2,0,0,NA,GIGYF2,ACIN1,0,0,NA,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_02,ANKHD1,SETD2,0,0,NA,SETD2,ANKHD1,0,3,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_03,ARID1B,PTPRD,1,70,0.014285714285714285,PTPRD,ARID1B,0,0,NA,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_04,CAMSAP2,BRD4,0,0,NA,BRD4,CAMSAP2,0,0,NA,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_05,CHD4,TULP4,0,0,NA,TULP4,CHD4,0,0,NA,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_06,COL2A1,DCAF1,8,89,0.0898876404494382,DCAF1,COL2A1,0,0,NA,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_07,DDB1,UBN1,0,0,NA,UBN1,DDB1,0,0,NA,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_08,EIF4G3,RBBP6,0,0,NA,RBBP6,EIF4G3,0,0,NA,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_09,NAV1,CKAP5,0,0,NA,CKAP5,NAV1,0,0,NA,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_10,NSD3,NUP153,0,0,NA,NUP153,NSD3,0,0,NA,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_11,SCN2A,MYH9,3,29,0.10344827586206896,MYH9,SCN2A,1,1,1,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,TRUE,-89.65517241379311
+B,B_12,SPTBN1,JMJD1C,1,4,0.25,JMJD1C,SPTBN1,0,0,NA,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_13,TANC2,CHD2,0,0,NA,CHD2,TANC2,4,34,0.11764705882352941,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_14,TNRC6C,LRRC7,0,0,NA,LRRC7,TNRC6C,0,0,NA,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_15,TSC2,POGZ,0,205,0,POGZ,TSC2,3,21,0.14285714285714285,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,TRUE,-14.285714285714285
+B,B_16,UBAP2L,IPO5,0,1,0,IPO5,UBAP2L,0,0,NA,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_17,UNC79,EP300,0,0,NA,EP300,UNC79,0,13,0,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_18,VCAN,SRCAP,0,4,0,SRCAP,VCAN,3,10,0.3,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,TRUE,-30
+B,B_19,WNK1,ZNF407,0,0,NA,ZNF407,WNK1,0,0,NA,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,FALSE,NA
+B,B_20,ZMYM4,PBRM1,0,0,NA,PBRM1,ZMYM4,0,0,NA,eligible_ge2_gene_corroborated,P/LP with >=2 stars and Entrez corroboration,Sensitivity,ClinVar-to-population,FALSE,NA

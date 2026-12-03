@@ -1,0 +1,3 @@
+group,n_genes,n_reconstructed_pLoF_SNVs,n_stop,n_donor,n_acceptor,n_multiple_consequences,n_primary_gnomAD_overlap
+Background,316,11442,6928,2338,2176,0,438
+Discordant,31,2176,1231,506,439,0,156

@@ -1,0 +1,3 @@
+group,n_genes,n_reconstructed_stop_SNVs,n_MC_stop_gained,n_without_MC_stop_gained,n_in_primary_gnomAD_stop
+Background,257,6928,6928,0,308
+Discordant,28,1231,1231,0,88

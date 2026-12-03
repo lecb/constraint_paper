@@ -1,0 +1,2 @@
+n_archived_releases,selected_release_date,selected_release_before_cutoff,selected_index_listed,both_remote_resources_available,directory_checksums_verified,original_variant_cache_unchanged,full_VCF_downloaded,variant_matching_performed,hypothesis_tests_performed,clinvar_preflight_complete
+1,2026-11-29,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,TRUE

@@ -1,0 +1,19 @@
+group,classification_category,n_variants
+Background,Benign/Likely benign,8
+Background,Conflicting classification,47
+Background,Likely pathogenic,64
+Background,Missing germline classification,43
+Background,Mixed P/LP classification,1
+Background,No ClinVar allele record,2904
+Background,Pathogenic,136
+Background,Pathogenic/Likely pathogenic,39
+Background,Uncertain significance,100
+Discordant,Benign/Likely benign,4
+Discordant,Conflicting classification,15
+Discordant,Likely pathogenic,36
+Discordant,Missing germline classification,9
+Discordant,No ClinVar allele record,896
+Discordant,No classification provided,1
+Discordant,Pathogenic,44
+Discordant,Pathogenic/Likely pathogenic,9
+Discordant,Uncertain significance,38

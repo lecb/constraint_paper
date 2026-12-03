@@ -1,0 +1,9 @@
+group,n_reconstructed_ClinVar,n_eligible,n_eligible_genes,n_eligible_in_primary_gnomAD,definition,field,priority
+Background,11442,2157,121,120,P/LP with >=2 review stars,eligible_ge2,Primary
+Discordant,2176,448,14,29,P/LP with >=2 review stars,eligible_ge2,Primary
+Background,11442,8108,164,229,P/LP with >=1 review star,eligible_ge1,Sensitivity
+Discordant,2176,1518,20,85,P/LP with >=1 review star,eligible_ge1,Sensitivity
+Background,11442,8659,169,239,P/LP with any recognised review status,eligible_any_stars,Sensitivity
+Discordant,2176,1589,21,89,P/LP with any recognised review status,eligible_any_stars,Sensitivity
+Background,11442,2157,121,120,P/LP with >=2 stars and Entrez corroboration,eligible_ge2_gene_corroborated,Sensitivity
+Discordant,2176,448,14,29,P/LP with >=2 stars and Entrez corroboration,eligible_ge2_gene_corroborated,Sensitivity

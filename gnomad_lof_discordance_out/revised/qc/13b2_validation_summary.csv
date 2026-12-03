@@ -1,0 +1,2 @@
+release_date,n_local_resources,VCF_size_verified,index_size_verified,official_VCF_MD5_verified,GRCh38_assembly_verified,n_indexed_chromosomes,n_INFO_fields,required_INFO_fields_available,local_tabix_query_successful,n_pilot_records,original_inputs_unchanged,variant_matching_performed,clinical_filtering_performed,hypothesis_tests_performed,clinvar_resource_complete
+2026-11-29,3,TRUE,TRUE,TRUE,TRUE,32,39,TRUE,TRUE,202,TRUE,FALSE,FALSE,FALSE,TRUE

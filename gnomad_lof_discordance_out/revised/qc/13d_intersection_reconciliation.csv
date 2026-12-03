@@ -1,0 +1,9 @@
+definition,field,priority,group,n_primary_gnomAD,n_eligible_ClinVar,n_overlap_from_ClinVar,n_overlap_from_gnomAD,exact_intersection
+P/LP with >=2 review stars,eligible_ge2,Primary,Discordant,1052,448,29,29,TRUE
+P/LP with >=2 review stars,eligible_ge2,Primary,Background,3342,2157,120,120,TRUE
+P/LP with >=1 review star,eligible_ge1,Sensitivity,Discordant,1052,1518,85,85,TRUE
+P/LP with >=1 review star,eligible_ge1,Sensitivity,Background,3342,8108,229,229,TRUE
+P/LP with any recognised review status,eligible_any_stars,Sensitivity,Discordant,1052,1589,89,89,TRUE
+P/LP with any recognised review status,eligible_any_stars,Sensitivity,Background,3342,8659,239,239,TRUE
+P/LP with >=2 stars and Entrez corroboration,eligible_ge2_gene_corroborated,Sensitivity,Discordant,1052,448,29,29,TRUE
+P/LP with >=2 stars and Entrez corroboration,eligible_ge2_gene_corroborated,Sensitivity,Background,3342,2157,120,120,TRUE

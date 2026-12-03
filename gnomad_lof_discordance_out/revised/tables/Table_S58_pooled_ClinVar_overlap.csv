@@ -1,0 +1,9 @@
+definition,field,priority,direction,discordant_denominator,background_denominator,discordant_overlap,background_overlap,discordant_proportion,background_proportion,difference_pp,crude_OR,interpretation
+P/LP with >=2 review stars,eligible_ge2,Primary,Population-to-ClinVar,1052,3342,29,120,0.027566539923954372,0.03590664272890485,-0.8340102804950477,0.7611436950146627,Pooled descriptive estimate
+P/LP with >=2 review stars,eligible_ge2,Primary,ClinVar-to-population,448,2157,29,120,0.06473214285714286,0.055632823365785816,0.9099319491357047,1.1748806682577566,Pooled descriptive estimate
+P/LP with >=1 review star,eligible_ge1,Sensitivity,Population-to-ClinVar,1052,3342,85,229,0.08079847908745247,0.06852184320766008,1.2276635879792386,1.1949124605428936,Pooled descriptive estimate
+P/LP with >=1 review star,eligible_ge1,Sensitivity,ClinVar-to-population,1518,8108,85,229,0.055994729907773384,0.028243709916132214,2.775101999164117,2.040837160261704,Pooled descriptive estimate
+P/LP with any recognised review status,eligible_any_stars,Sensitivity,Population-to-ClinVar,1052,3342,89,239,0.08460076045627377,0.07151406343506882,1.308669702120495,1.199907019990702,Pooled descriptive estimate
+P/LP with any recognised review status,eligible_any_stars,Sensitivity,ClinVar-to-population,1589,8659,89,239,0.05601006922592826,0.027601339646610462,2.8408729579317797,2.0903207810320783,Pooled descriptive estimate
+P/LP with >=2 stars and Entrez corroboration,eligible_ge2_gene_corroborated,Sensitivity,Population-to-ClinVar,1052,3342,29,120,0.027566539923954372,0.03590664272890485,-0.8340102804950477,0.7611436950146627,Pooled descriptive estimate
+P/LP with >=2 stars and Entrez corroboration,eligible_ge2_gene_corroborated,Sensitivity,ClinVar-to-population,448,2157,29,120,0.06473214285714286,0.055632823365785816,0.9099319491357047,1.1748806682577566,Pooled descriptive estimate

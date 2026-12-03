@@ -1,0 +1,5 @@
+group,observed_consequence,n_observed,n_essential_positions_exact,n_translated_junctions_exact
+Background,splice_acceptor_variant,619,619,619
+Background,splice_donor_variant,520,520,520
+Discordant,splice_acceptor_variant,183,183,183
+Discordant,splice_donor_variant,160,160,160

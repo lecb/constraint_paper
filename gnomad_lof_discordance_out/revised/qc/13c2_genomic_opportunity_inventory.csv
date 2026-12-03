@@ -1,0 +1,5 @@
+group,strand,n_genes,n_opportunities,n_unique_genomic_alleles
+Background,+,162,76283,76283
+Background,-,166,74775,74775
+Discordant,+,20,16306,16306
+Discordant,-,12,13213,13213

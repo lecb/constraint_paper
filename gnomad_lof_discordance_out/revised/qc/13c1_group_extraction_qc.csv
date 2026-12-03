@@ -1,0 +1,3 @@
+group,n_genes,n_genes_with_candidates,raw_VCF_records,biallelic_SNVs,duplicate_records_removed,retained_gene_record_assignments
+Background,328,328,240626,216704,0,216704
+Discordant,32,32,58305,53075,0,53075

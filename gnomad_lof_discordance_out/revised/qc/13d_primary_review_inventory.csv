@@ -1,0 +1,7 @@
+group,review_stars,in_primary_gnomAD,n_variants
+Background,2,FALSE,2023
+Background,2,TRUE,119
+Background,3,FALSE,14
+Background,3,TRUE,1
+Discordant,2,FALSE,419
+Discordant,2,TRUE,29

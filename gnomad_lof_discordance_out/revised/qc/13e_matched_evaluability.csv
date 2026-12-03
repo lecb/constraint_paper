@@ -1,0 +1,9 @@
+design,field,n_frozen_pairs,n_population_to_ClinVar_pairs,n_ClinVar_to_population_pairs
+A,eligible_any_stars,31,31,14
+A,eligible_ge1,31,31,14
+A,eligible_ge2,31,31,5
+A,eligible_ge2_gene_corroborated,31,31,5
+B,eligible_any_stars,20,20,5
+B,eligible_ge1,20,20,5
+B,eligible_ge2,20,20,3
+B,eligible_ge2_gene_corroborated,20,20,3

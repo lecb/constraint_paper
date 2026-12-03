@@ -1,0 +1,5 @@
+group,reconstructed_consequence,n_genes,n_reconstructed_assignments,n_unique_alleles,n_MC_agreement,n_MC_disagreement,n_primary_gnomAD_overlap
+Background,splice_acceptor_variant,280,2176,2176,2176,0,69
+Background,splice_donor_variant,281,2338,2338,2338,0,61
+Discordant,splice_acceptor_variant,29,439,439,439,0,35
+Discordant,splice_donor_variant,29,506,506,506,0,33

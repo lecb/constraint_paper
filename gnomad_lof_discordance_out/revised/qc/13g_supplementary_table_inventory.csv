@@ -1,0 +1,8 @@
+table,path,n_rows,parse_problems,reconciled,exists,md5
+S56,gnomad_lof_discordance_out/revised/tables/Table_S56_primary_ClinVar_PLP_alleles.csv,2605,0,TRUE,TRUE,a738caebc766858b81438caeba193444
+S57,gnomad_lof_discordance_out/revised/tables/Table_S57_gene_level_ClinVar_denominators.csv,1440,0,TRUE,TRUE,3b94316000129fa2b3b5d75d2ea1f745
+S58,gnomad_lof_discordance_out/revised/tables/Table_S58_pooled_ClinVar_overlap.csv,8,0,TRUE,TRUE,86011ffe4fdeac4cfaa99a80aba5eed2
+S59,gnomad_lof_discordance_out/revised/tables/Table_S59_gene_level_ClinVar_comparisons.csv,8,0,TRUE,TRUE,75b26c9c9b7d41fc9a778f3886752749
+S60,gnomad_lof_discordance_out/revised/tables/Table_S60_gene_cluster_bootstrap_ClinVar.csv,8,0,TRUE,TRUE,5a52db43d5902c1d383e6d5e688afcdd
+S61,gnomad_lof_discordance_out/revised/tables/Table_S61_ClinVar_leave_one_gene_out.csv,476,0,TRUE,TRUE,bda1ba55cef1c40b0610e9644f63c136
+S62,gnomad_lof_discordance_out/revised/tables/Table_S62_matched_ClinVar_comparisons.csv,16,0,TRUE,TRUE,65d5e840cb04071beb5a20d1030d0516

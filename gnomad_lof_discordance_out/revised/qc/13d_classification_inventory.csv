@@ -1,0 +1,20 @@
+group,classification_category,n_variants
+Background,Benign/Likely benign,19
+Background,Conflicting classification,136
+Background,Likely pathogenic,2228
+Background,Missing germline classification,1716
+Background,Mixed P/LP classification,2
+Background,No classification provided,32
+Background,Other germline classification,3
+Background,Pathogenic,5729
+Background,Pathogenic/Likely pathogenic,702
+Background,Uncertain significance,875
+Discordant,Benign/Likely benign,12
+Discordant,Conflicting classification,43
+Discordant,Likely pathogenic,423
+Discordant,Missing germline classification,251
+Discordant,No classification provided,81
+Discordant,Other germline classification,1
+Discordant,Pathogenic,1037
+Discordant,Pathogenic/Likely pathogenic,129
+Discordant,Uncertain significance,199

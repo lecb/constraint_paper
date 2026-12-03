@@ -1,0 +1,17 @@
+field,priority,direction,group,n_genes,n_evaluable,n_undefined,n_zero_overlap,n_positive_overlap,total_numerator,total_denominator
+eligible_any_stars,Sensitivity,ClinVar-to-population,Background,328,169,159,81,88,239,8659
+eligible_any_stars,Sensitivity,ClinVar-to-population,Discordant,32,21,11,1,20,89,1589
+eligible_any_stars,Sensitivity,Population-to-ClinVar,Background,328,309,19,221,88,239,3342
+eligible_any_stars,Sensitivity,Population-to-ClinVar,Discordant,32,32,0,12,20,89,1052
+eligible_ge1,Sensitivity,ClinVar-to-population,Background,328,164,164,79,85,229,8108
+eligible_ge1,Sensitivity,ClinVar-to-population,Discordant,32,20,12,1,19,85,1518
+eligible_ge1,Sensitivity,Population-to-ClinVar,Background,328,309,19,224,85,229,3342
+eligible_ge1,Sensitivity,Population-to-ClinVar,Discordant,32,32,0,13,19,85,1052
+eligible_ge2,Primary,ClinVar-to-population,Background,328,121,207,70,51,120,2157
+eligible_ge2,Primary,ClinVar-to-population,Discordant,32,14,18,3,11,29,448
+eligible_ge2,Primary,Population-to-ClinVar,Background,328,309,19,258,51,120,3342
+eligible_ge2,Primary,Population-to-ClinVar,Discordant,32,32,0,21,11,29,1052
+eligible_ge2_gene_corroborated,Sensitivity,ClinVar-to-population,Background,328,121,207,70,51,120,2157
+eligible_ge2_gene_corroborated,Sensitivity,ClinVar-to-population,Discordant,32,14,18,3,11,29,448
+eligible_ge2_gene_corroborated,Sensitivity,Population-to-ClinVar,Background,328,309,19,258,51,120,3342
+eligible_ge2_gene_corroborated,Sensitivity,Population-to-ClinVar,Discordant,32,32,0,21,11,29,1052
